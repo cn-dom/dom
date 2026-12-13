@@ -1,230 +1,202 @@
 {
-  "updatedAt": "2026-12-12T10:44:52.597023+00:00",
+  "updatedAt": "2026-12-13T02:39:15.017919+00:00",
   "source": "DHMZ",
   "stations": {
     "RC Bilogora": {
-      "temp": "3.3",
-      "condition": "pretežno oblačno",
-      "wind": "S",
-      "humidity": "75"
+      "temp": "-0.7",
+      "condition": "umjereno jak vjetar",
+      "wind": "SW",
+      "humidity": "94"
     },
     "Bjelovar": {
-      "temp": "4.2",
-      "condition": "umjereno oblačno",
-      "wind": "NW",
-      "humidity": "69"
+      "temp": "-2.9",
+      "condition": "lahor",
+      "wind": "NE",
+      "humidity": "97"
     },
     "Crikvenica": {
-      "temp": "12.1",
+      "temp": "2.7",
       "condition": "povjetarac",
-      "wind": "SW",
-      "humidity": "32"
+      "wind": "N",
+      "humidity": "88"
     },
     "Dubrovnik": {
-      "temp": "10.5",
-      "condition": "vedro",
-      "wind": "SW",
-      "humidity": "24"
+      "temp": "5.9",
+      "condition": "povjetarac",
+      "wind": "-",
+      "humidity": "41"
     },
     "Dubrovnik-aerodrom": {
-      "temp": "9.0",
+      "temp": "4.6",
       "condition": "vedro",
       "wind": "NE",
-      "humidity": "35"
+      "humidity": "45"
     },
     "Gospić": {
-      "temp": "4.8",
-      "condition": "vedro",
-      "wind": "SW",
-      "humidity": "68"
+      "temp": "-6.1",
+      "condition": "lahor",
+      "wind": "NE",
+      "humidity": "99"
     },
     "RC Gradište (kod Županje)": {
-      "temp": "5.9",
-      "condition": "pretežno vedro",
-      "wind": "NW",
-      "humidity": "66"
+      "temp": "-0.8",
+      "condition": "povjetarac",
+      "wind": "SW",
+      "humidity": "94"
     },
     "Karlovac": {
-      "temp": "4.1",
-      "condition": "vedro",
-      "wind": "N",
-      "humidity": "82"
+      "temp": "-4.9",
+      "condition": "lahor",
+      "wind": "SE",
+      "humidity": "100"
     },
     "Knin": {
-      "temp": "9.3",
-      "condition": "vedro",
-      "wind": "N",
-      "humidity": "37"
+      "temp": "-3.7",
+      "condition": "-",
+      "wind": "W",
+      "humidity": "96"
     },
     "Križevci": {
-      "temp": "4.7",
-      "condition": "pretežno vedro",
-      "wind": "W",
-      "humidity": "67"
+      "temp": "-3.5",
+      "condition": "lahor",
+      "wind": "S",
+      "humidity": "99"
     },
     "Makarska": {
-      "temp": "11.1",
-      "condition": "vedro",
-      "wind": "N",
-      "humidity": "30"
-    },
-    "Opatija": {
-      "temp": "10.3",
+      "temp": "6.6",
       "condition": "povjetarac",
       "wind": "NE",
-      "humidity": "36"
+      "humidity": "39"
+    },
+    "Opatija": {
+      "temp": "4.7",
+      "condition": "-",
+      "wind": "NW",
+      "humidity": "80"
     },
     "RC Osijek-Čepin": {
-      "temp": "6.7",
-      "condition": "pretežno vedro",
-      "wind": "NW",
-      "humidity": "63"
+      "temp": "0.0",
+      "condition": "povjetarac",
+      "wind": "SW",
+      "humidity": "97"
     },
     "Pazin": {
-      "temp": "5.7",
-      "condition": "vedro",
-      "wind": "W",
-      "humidity": "86"
+      "temp": "-3.8",
+      "condition": "lahor",
+      "wind": "SW",
+      "humidity": "100"
     },
     "Pula-aerodrom": {
-      "temp": "10.4",
+      "temp": "0.5",
       "condition": "vedro",
-      "wind": "W",
-      "humidity": "39"
+      "wind": "E",
+      "humidity": "93"
     },
     "Rijeka": {
-      "temp": "10.8",
-      "condition": "vedro",
-      "wind": "SE",
-      "humidity": "38"
+      "temp": "6.5",
+      "condition": "povjetarac",
+      "wind": "N",
+      "humidity": "73"
     },
     "Rijeka-aerodrom": {
-      "temp": "11.1",
-      "condition": "vedro",
-      "wind": "W",
-      "humidity": "31"
-    },
-    "Senj": {
-      "temp": "11.1",
-      "condition": "vedro",
-      "wind": "E",
-      "humidity": "36"
-    },
-    "Sisak": {
-      "temp": "5.0",
-      "condition": "vedro",
-      "wind": "W",
-      "humidity": "79"
-    },
-    "Slavonski Brod": {
-      "temp": "4.4",
-      "condition": "vedro",
-      "wind": "SW",
-      "humidity": "89"
-    },
-    "Split-Marjan": {
-      "temp": "9.4",
-      "condition": "vedro, vjetrovito",
-      "wind": "NE",
-      "humidity": "31"
-    },
-    "Split-aerodrom": {
-      "temp": "11.3",
-      "condition": "vedro",
-      "wind": "NE",
-      "humidity": "30"
-    },
-    "Šibenik": {
-      "temp": "9.9",
-      "condition": "vedro",
-      "wind": "N",
-      "humidity": "32"
-    },
-    "Varaždin": {
-      "temp": "6.1",
-      "condition": "vedro",
-      "wind": "SW",
-      "humidity": "74"
-    },
-    "Zadar": {
-      "temp": "13.0",
+      "temp": "3.3",
       "condition": "vedro",
       "wind": "SE",
-      "humidity": "31"
+      "humidity": "95"
+    },
+    "Senj": {
+      "temp": "8.1",
+      "condition": "lahor",
+      "wind": "SE",
+      "humidity": "74"
+    },
+    "Sisak": {
+      "temp": "-4.0",
+      "condition": "lahor",
+      "wind": "SW",
+      "humidity": "94"
+    },
+    "Slavonski Brod": {
+      "temp": "-3.5",
+      "condition": "-",
+      "wind": "C",
+      "humidity": "93"
+    },
+    "Split-Marjan-Marjan": {
+      "temp": "5.6",
+      "condition": "-",
+      "wind": "-",
+      "humidity": "39"
+    },
+    "Split-aerodrom": {
+      "temp": "2.0",
+      "condition": "vedro",
+      "wind": "N",
+      "humidity": "63"
+    },
+    "Šibenik": {
+      "temp": "1.9",
+      "condition": "-",
+      "wind": "NE",
+      "humidity": "67"
+    },
+    "Varaždin": {
+      "temp": "-2.2",
+      "condition": "povjetarac",
+      "wind": "W",
+      "humidity": "75"
+    },
+    "Zadar": {
+      "temp": "4.8",
+      "condition": "povjetarac",
+      "wind": "E",
+      "humidity": "62"
     },
     "Zadar-aerodrom": {
-      "temp": "10.6",
+      "temp": "-1.6",
       "condition": "vedro",
-      "wind": "E",
-      "humidity": "28"
-    },
-    "Zagreb-Grič": {
-      "temp": "5.7",
-      "condition": "vedro",
-      "wind": "SW",
-      "humidity": "66"
+      "wind": "SE",
+      "humidity": "82"
     },
     "Zagreb-Maksimir": {
-      "temp": "5.4",
-      "condition": "vedro",
-      "wind": "S",
-      "humidity": "64"
+      "temp": "-4.7",
+      "condition": "-",
+      "wind": "NW",
+      "humidity": "89"
     },
     "Zagreb-aerodrom": {
-      "temp": "4.1",
-      "condition": "vedro",
-      "wind": "SW",
-      "humidity": "77"
-    },
-    "Zagreb": {
-      "temp": "4.1",
-      "condition": "vedro",
-      "wind": "SW",
-      "humidity": "77"
-    },
-    "Split": {
-      "temp": "11.3",
-      "condition": "vedro",
-      "wind": "NE",
-      "humidity": "30"
-    },
-    "Pula": {
-      "temp": "10.4",
+      "temp": "-5.7",
       "condition": "vedro",
       "wind": "W",
-      "humidity": "39"
+      "humidity": "95"
+    },
+    "Zagreb": {
+      "temp": "-5.7",
+      "condition": "vedro",
+      "wind": "W",
+      "humidity": "95"
+    },
+    "Split": {
+      "temp": "2.0",
+      "condition": "vedro",
+      "wind": "N",
+      "humidity": "63"
+    },
+    "Pula": {
+      "temp": "0.5",
+      "condition": "vedro",
+      "wind": "E",
+      "humidity": "93"
     }
   },
   "alerts": [
     "Žuto upozorenje za vjetar",
-    "Jaka bura s olujnim udarima.",
-    "Žuto upozorenje za vjetar",
-    "Jaka bura s olujnim udarima.",
-    "Žuto upozorenje za vjetar",
-    "Jaka bura s olujnim udarima.",
+    "U Gorskom kotaru mjestimice jak jugozapadni vjetar s olujnim udarima.",
     "Yellow wind warning",
-    "Strong bura (NE wind) with gale force gusts.",
-    "Yellow wind warning",
-    "Strong bura (NE wind) with gale force gusts.",
-    "Yellow wind warning",
-    "Strong bura (NE wind) with gale force gusts.",
+    "Strong SW wind with gale force gusts in Gorski kotar locally.",
     "Žuto upozorenje za vjetar",
-    "Mjestimice pojačana bura. Najjači udari vjetra 35-40 čvorova (65-75 km/h)",
-    "Žuto upozorenje za vjetar",
-    "Jaka i vrlo jaka bura. Najjači udari vjetra 35-55 čvorova (65-100 km/h)",
-    "Žuto upozorenje za vjetar",
-    "Pojačana, mjestimice jaka bura i sjeverni vjetar. Najjači udari vjetra 35-45 čvorova (65-85 km/h)",
-    "Žuto upozorenje za vjetar",
-    "Jaka, do sredine dana mjestimice vrlo jaka bura i sjeverni vjetar. Najjači udari vjetra 35-60 čvorova (65-110 km/h)",
-    "Žuto upozorenje za vjetar",
-    "Pojačana, mjestimice jaka bura. Najjači udari vjetra 35-45 čvorova (65-85 km/h)",
+    "Moguća je pojačana bura. Najjači udari vjetra 35-40 čvorova (65-75 km/h)",
     "Yellow wind warning",
-    "Locally fresh NE wind. Maximum wind gusts 35-40 knots (65-75 km/h)",
-    "Yellow wind warning",
-    "Strong and near gale NE wind. Maximum wind gusts 35-55 knots (65-100 km/h)",
-    "Yellow wind warning",
-    "Fresh, locally strong NE and N wind. Maximum wind gusts 35-45 knots (65-85 km/h)",
-    "Yellow wind warning",
-    "Strong, until noon locally near gale NE and N wind. Maximum wind gusts 35-60 knots (65-110 km/h)"
+    "Fresh NE breeze possible. Maximum wind gusts 35-40 knots (65-75 km/h)"
   ]
 }
