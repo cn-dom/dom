@@ -1,198 +1,174 @@
 {
-  "updatedAt": "2026-12-18T20:25:24.263274+00:00",
+  "updatedAt": "2026-12-18T23:53:24.411855+00:00",
   "source": "DHMZ",
   "stations": {
     "RC Bilogora": {
-      "temp": "11.7",
-      "condition": "pretežno oblačno",
+      "temp": "11.4",
+      "condition": "slab vjetar",
       "wind": "S",
-      "humidity": "67"
+      "humidity": "69"
     },
     "Bjelovar": {
-      "temp": "9.8",
-      "condition": "potpuno oblačno",
-      "wind": "SE",
+      "temp": "10.3",
+      "condition": "lahor",
+      "wind": "E",
       "humidity": "79"
     },
-    "Crikvenica": {
-      "temp": "13.8",
-      "condition": "slab vjetar",
-      "wind": "E",
-      "humidity": "86"
-    },
     "Dubrovnik": {
-      "temp": "15.1",
-      "condition": "pretežno oblačno, jak vjetar",
-      "wind": "NW",
-      "humidity": "87"
+      "temp": "15.2",
+      "condition": "umjereno jak vjetar",
+      "wind": "SE",
+      "humidity": "88"
     },
     "Dubrovnik-aerodrom": {
-      "temp": "13.8",
-      "condition": "potpuno oblačno, vjetrovito",
-      "wind": "SE",
-      "humidity": "85"
-    },
-    "Gospić": {
-      "temp": "11.0",
-      "condition": "slaba kiša",
+      "temp": "13.9",
+      "condition": "pretežno oblačno",
       "wind": "S",
-      "humidity": "81"
+      "humidity": "88"
     },
     "RC Gradište (kod Županje)": {
-      "temp": "6.2",
-      "condition": "potpuno oblačno",
-      "wind": "E",
-      "humidity": "86"
-    },
-    "Karlovac": {
-      "temp": "13.5",
-      "condition": "slaba kiša",
-      "wind": "NW",
+      "temp": "9.5",
+      "condition": "povjetarac",
+      "wind": "SE",
       "humidity": "71"
     },
+    "Karlovac": {
+      "temp": "11.0",
+      "condition": "lahor",
+      "wind": "N",
+      "humidity": "90"
+    },
     "Knin": {
-      "temp": "13.0",
-      "condition": "slaba kiša",
+      "temp": "11.2",
+      "condition": "povjetarac",
       "wind": "SE",
-      "humidity": "70"
+      "humidity": "93"
     },
     "Križevci": {
-      "temp": "10.3",
-      "condition": "potpuno oblačno",
-      "wind": "SE",
-      "humidity": "73"
+      "temp": "12.0",
+      "condition": "povjetarac",
+      "wind": "SW",
+      "humidity": "81"
     },
     "Makarska": {
-      "temp": "14.8",
-      "condition": "potpuno oblačno",
+      "temp": "15.1",
+      "condition": "umjeren vjetar",
       "wind": "E",
-      "humidity": "73"
+      "humidity": "69"
     },
     "Opatija": {
-      "temp": "13.1",
+      "temp": "12.7",
       "condition": "slab vjetar",
       "wind": "S",
       "humidity": "97"
     },
     "RC Osijek-Čepin": {
-      "temp": "7.7",
-      "condition": "pretežno oblačno",
-      "wind": "SE",
-      "humidity": "91"
+      "temp": "8.4",
+      "condition": "slab vjetar",
+      "wind": "S",
+      "humidity": "80"
     },
     "Pazin": {
-      "temp": "10.8",
-      "condition": "slaba kiša",
+      "temp": "10.9",
+      "condition": "povjetarac",
       "wind": "S",
-      "humidity": "95"
+      "humidity": "97"
     },
     "Pula-aerodrom": {
-      "temp": "13.5",
-      "condition": "pretežno oblačno",
-      "wind": "S",
-      "humidity": "88"
-    },
-    "Rijeka": {
-      "temp": "12.4",
-      "condition": "slaba kiša",
-      "wind": "SE",
-      "humidity": "94"
-    },
-    "Rijeka-aerodrom": {
       "temp": "12.9",
-      "condition": "umjereno oblačno",
-      "wind": "SE",
-      "humidity": "90"
-    },
-    "Senj": {
-      "temp": "13.7",
-      "condition": "slaba kiša",
-      "wind": "SE",
-      "humidity": "83"
-    },
-    "Sisak": {
-      "temp": "14.7",
       "condition": "potpuno oblačno",
       "wind": "S",
-      "humidity": "56"
+      "humidity": "76"
+    },
+    "Rijeka": {
+      "temp": "12.8",
+      "condition": "lahor",
+      "wind": "S",
+      "humidity": "97"
+    },
+    "Rijeka-aerodrom": {
+      "temp": "13.6",
+      "condition": "pretežno oblačno",
+      "wind": "S",
+      "humidity": "72"
+    },
+    "Senj": {
+      "temp": "14.0",
+      "condition": "povjetarac",
+      "wind": "SW",
+      "humidity": "84"
+    },
+    "Sisak": {
+      "temp": "13.3",
+      "condition": "povjetarac",
+      "wind": "S",
+      "humidity": "74"
     },
     "Slavonski Brod": {
-      "temp": "5.2",
-      "condition": "pretežno oblačno",
+      "temp": "4.6",
+      "condition": "lahor",
       "wind": "NE",
-      "humidity": "87"
+      "humidity": "100"
     },
-    "Split-Marjan": {
-      "temp": "14.1",
-      "condition": "potpuno oblačno, jak vjetar",
-      "wind": "SE",
-      "humidity": "82"
+    "Split-Marjan-Marjan": {
+      "temp": "13.9",
+      "condition": "-",
+      "wind": "-",
+      "humidity": "89"
     },
     "Split-aerodrom": {
-      "temp": "15.3",
-      "condition": "pretežno oblačno",
+      "temp": "15.0",
+      "condition": "potpuno oblačno",
       "wind": "SE",
       "humidity": "73"
     },
     "Šibenik": {
-      "temp": "14.4",
-      "condition": "potpuno oblačno",
-      "wind": "E",
+      "temp": "14.7",
+      "condition": "slab vjetar",
+      "wind": "SE",
       "humidity": "77"
     },
     "Varaždin": {
-      "temp": "12.2",
-      "condition": "slaba kiša",
+      "temp": "11.9",
+      "condition": "slab vjetar",
       "wind": "S",
-      "humidity": "64"
+      "humidity": "69"
     },
     "Zadar": {
-      "temp": "14.6",
-      "condition": "slaba kiša, jak vjetar",
+      "temp": "14.8",
+      "condition": "umjereno jak vjetar",
       "wind": "SE",
       "humidity": "88"
     },
     "Zadar-aerodrom": {
-      "temp": "13.5",
-      "condition": "potpuno oblačno, vjetrovito",
-      "wind": "SE",
-      "humidity": "83"
-    },
-    "Zagreb-Grič": {
-      "temp": "13.1",
+      "temp": "13.4",
       "condition": "potpuno oblačno",
-      "wind": "SW",
-      "humidity": "67"
-    },
-    "Zagreb-Maksimir": {
-      "temp": "13.0",
-      "condition": "slaba kiša",
-      "wind": "SW",
-      "humidity": "66"
+      "wind": "SE",
+      "humidity": "88"
     },
     "Zagreb-aerodrom": {
-      "temp": "13.1",
-      "condition": "pretežno oblačno",
+      "temp": "11.1",
+      "condition": "potpuno oblačno",
       "wind": "S",
-      "humidity": "65"
+      "humidity": "83"
     },
     "Zagreb": {
-      "temp": "13.1",
-      "condition": "pretežno oblačno",
+      "temp": "11.1",
+      "condition": "potpuno oblačno",
       "wind": "S",
-      "humidity": "65"
+      "humidity": "83"
     },
     "Split": {
-      "temp": "15.3",
-      "condition": "pretežno oblačno",
+      "temp": "15.0",
+      "condition": "potpuno oblačno",
       "wind": "SE",
       "humidity": "73"
     },
     "Pula": {
-      "temp": "13.5",
-      "condition": "pretežno oblačno",
+      "temp": "12.9",
+      "condition": "potpuno oblačno",
       "wind": "S",
-      "humidity": "88"
+      "humidity": "76"
     }
   },
   "alerts": [
@@ -201,30 +177,30 @@
     "Žuto upozorenje za kišu",
     "Lokalno obilna kiša. Moguće urbane i bujične poplave.",
     "Žuto upozorenje za vjetar",
-    "Na obali jako do olujno jugo i južni vjetar.",
+    "Mjestimice jak južni vjetar i jugo.",
+    "Žuto upozorenje za vjetar",
+    "Duž obale jako do olujno jugo i južni vjetar.",
     "Žuto upozorenje za kišu",
     "Lokalno mogući obilni pljuskovi, osobito uz obalu i na otocima. Moguća je i sugradica.",
     "Žuto upozorenje za vjetar",
-    "Jako do olujno jugo.",
+    "Jako do olujno jugo i južni vjetar.",
     "Žuto upozorenje za kišu",
     "Lokalno mogući obilni pljuskovi. Moguća je i sugradica.",
     "Žuto upozorenje za vjetar",
-    "Jako do olujno jugo.",
+    "Jako do olujno jugo i južni vjetar.",
     "Žuto upozorenje za vjetar",
-    "Jako do olujno jugo.",
+    "Jako do olujno jugo i južni vjetar.",
     "Žuto upozorenje za vjetar",
-    "Jako do olujno jugo.",
+    "Jako do olujno jugo i južni vjetar.",
     "Yellow wind warning",
     "On the coast strong and gale force jugo (SE wind) and S wind, in the mountains SW wind.",
     "Yellow rain warning",
     "Heavy rain locally. Possible urban and flash floods.",
     "Yellow wind warning",
+    "Locally strong and gale force S and SE wind.",
+    "Yellow wind warning",
     "Strong jugo (SE wind) and S wind with gale force gusts along the coast.",
     "Yellow rain warning",
-    "Heavy rainshowers possible locally, especially along the coast and on the islands.",
-    "Yellow wind warning",
-    "Strong jugo (SE wind) with gale force gusts.",
-    "Yellow rain warning",
-    "Heavy rainshowers in a short time locally possible."
+    "Heavy rainshowers possible locally, especially along the coast and on the islands."
   ]
 }
