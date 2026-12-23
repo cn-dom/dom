@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-23T17:18:15.094564+00:00",
+  "generatedAt": "2026-12-23T22:57:17.490583+00:00",
   "source": "PatriaSoul repository",
   "counts": {
     "grad": 142,
@@ -736,7 +736,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057536+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446271+00:00"
     },
     {
       "id": "city-ivanic-grad",
@@ -753,7 +753,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057543+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446279+00:00"
     },
     {
       "id": "city-jastrebarsko",
@@ -770,7 +770,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057547+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446284+00:00"
     },
     {
       "id": "city-samobor",
@@ -787,7 +787,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057550+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446287+00:00"
     },
     {
       "id": "city-sveta-nedelja",
@@ -804,7 +804,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446290+00:00"
     },
     {
       "id": "city-sveti-ivan-zelina",
@@ -821,7 +821,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057555+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446293+00:00"
     },
     {
       "id": "city-velika-gorica",
@@ -838,7 +838,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057558+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446296+00:00"
     },
     {
       "id": "city-vrbovec",
@@ -855,7 +855,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057560+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446298+00:00"
     },
     {
       "id": "city-zapresic",
@@ -872,7 +872,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057562+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446301+00:00"
     },
     {
       "id": "city-donja-stubica",
@@ -889,7 +889,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057565+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446303+00:00"
     },
     {
       "id": "city-klanjec",
@@ -906,7 +906,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057567+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446306+00:00"
     },
     {
       "id": "city-krapina",
@@ -923,7 +923,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057569+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446309+00:00"
     },
     {
       "id": "city-oroslavje",
@@ -940,7 +940,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057572+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446311+00:00"
     },
     {
       "id": "city-pregrada",
@@ -957,7 +957,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057575+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446316+00:00"
     },
     {
       "id": "city-zabok",
@@ -974,7 +974,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057578+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446318+00:00"
     },
     {
       "id": "city-zlatar",
@@ -991,7 +991,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057580+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446321+00:00"
     },
     {
       "id": "city-glina",
@@ -1008,7 +1008,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057582+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446324+00:00"
     },
     {
       "id": "city-hrvatska-kostajnica",
@@ -1025,7 +1025,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057585+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446326+00:00"
     },
     {
       "id": "city-kutina",
@@ -1042,7 +1042,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057587+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446329+00:00"
     },
     {
       "id": "city-novska",
@@ -1059,7 +1059,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057590+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446331+00:00"
     },
     {
       "id": "city-petrinja",
@@ -1076,7 +1076,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057592+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446336+00:00"
     },
     {
       "id": "city-popovaca",
@@ -1093,7 +1093,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057594+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446338+00:00"
     },
     {
       "id": "city-sisak",
@@ -1110,7 +1110,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057596+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446341+00:00"
     },
     {
       "id": "city-duga-resa",
@@ -1127,7 +1127,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057598+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446343+00:00"
     },
     {
       "id": "city-karlovac",
@@ -1144,7 +1144,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057601+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446346+00:00"
     },
     {
       "id": "city-ogulin",
@@ -1161,7 +1161,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057603+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446348+00:00"
     },
     {
       "id": "city-ozalj",
@@ -1178,7 +1178,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057605+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446351+00:00"
     },
     {
       "id": "city-slunj",
@@ -1195,7 +1195,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057609+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446356+00:00"
     },
     {
       "id": "city-ivanec",
@@ -1212,7 +1212,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057612+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446358+00:00"
     },
     {
       "id": "city-lepoglava",
@@ -1229,7 +1229,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057615+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446363+00:00"
     },
     {
       "id": "city-ludbreg",
@@ -1246,7 +1246,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057618+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446365+00:00"
     },
     {
       "id": "city-novi-marof",
@@ -1263,7 +1263,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057620+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446368+00:00"
     },
     {
       "id": "city-varazdin",
@@ -1280,7 +1280,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057622+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446370+00:00"
     },
     {
       "id": "city-varazdinske-toplice",
@@ -1297,7 +1297,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057625+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446373+00:00"
     },
     {
       "id": "city-durdevac",
@@ -1314,7 +1314,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057628+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446379+00:00"
     },
     {
       "id": "city-koprivnica",
@@ -1331,7 +1331,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057631+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446381+00:00"
     },
     {
       "id": "city-krizevci",
@@ -1348,7 +1348,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057633+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446384+00:00"
     },
     {
       "id": "city-bjelovar",
@@ -1365,7 +1365,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057636+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446387+00:00"
     },
     {
       "id": "city-cazma",
@@ -1382,7 +1382,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057639+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446391+00:00"
     },
     {
       "id": "city-daruvar",
@@ -1399,7 +1399,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057642+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446393+00:00"
     },
     {
       "id": "city-garesnica",
@@ -1416,7 +1416,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057644+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446396+00:00"
     },
     {
       "id": "city-grubisno-polje",
@@ -1433,7 +1433,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057648+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446407+00:00"
     },
     {
       "id": "city-bakar",
@@ -1450,7 +1450,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057651+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446410+00:00"
     },
     {
       "id": "city-cres",
@@ -1467,7 +1467,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057654+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446413+00:00"
     },
     {
       "id": "city-crikvenica",
@@ -1484,7 +1484,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057656+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446415+00:00"
     },
     {
       "id": "city-cabar",
@@ -1501,7 +1501,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057658+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446418+00:00"
     },
     {
       "id": "city-delnice",
@@ -1518,7 +1518,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057662+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446422+00:00"
     },
     {
       "id": "city-kastav",
@@ -1535,7 +1535,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057666+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446426+00:00"
     },
     {
       "id": "city-kraljevica",
@@ -1552,7 +1552,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057669+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446429+00:00"
     },
     {
       "id": "city-krk",
@@ -1569,7 +1569,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057671+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446432+00:00"
     },
     {
       "id": "city-mali-losinj",
@@ -1586,7 +1586,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057673+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446434+00:00"
     },
     {
       "id": "city-novi-vinodolski",
@@ -1603,7 +1603,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057676+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446437+00:00"
     },
     {
       "id": "city-opatija",
@@ -1620,7 +1620,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057678+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446441+00:00"
     },
     {
       "id": "city-rab",
@@ -1637,7 +1637,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057682+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446444+00:00"
     },
     {
       "id": "city-rijeka",
@@ -1654,7 +1654,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057685+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446447+00:00"
     },
     {
       "id": "city-vrbovsko",
@@ -1671,7 +1671,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057687+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446449+00:00"
     },
     {
       "id": "city-gospic",
@@ -1688,7 +1688,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057689+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446452+00:00"
     },
     {
       "id": "city-novalja",
@@ -1705,7 +1705,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057692+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446454+00:00"
     },
     {
       "id": "city-otocac",
@@ -1722,7 +1722,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057695+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446459+00:00"
     },
     {
       "id": "city-senj",
@@ -1739,7 +1739,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057698+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446461+00:00"
     },
     {
       "id": "city-orahovica",
@@ -1756,7 +1756,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057702+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446466+00:00"
     },
     {
       "id": "city-slatina",
@@ -1773,7 +1773,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057704+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446468+00:00"
     },
     {
       "id": "city-virovitica",
@@ -1790,7 +1790,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057706+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446471+00:00"
     },
     {
       "id": "city-kutjevo",
@@ -1807,7 +1807,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057709+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446474+00:00"
     },
     {
       "id": "city-lipik",
@@ -1824,7 +1824,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057711+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446478+00:00"
     },
     {
       "id": "city-pakrac",
@@ -1841,7 +1841,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057714+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446480+00:00"
     },
     {
       "id": "city-pleternica",
@@ -1858,7 +1858,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057717+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446483+00:00"
     },
     {
       "id": "city-pozega",
@@ -1875,7 +1875,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057719+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446485+00:00"
     },
     {
       "id": "city-nova-gradiska",
@@ -1892,7 +1892,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057722+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446488+00:00"
     },
     {
       "id": "city-slavonski-brod",
@@ -1909,7 +1909,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057724+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446490+00:00"
     },
     {
       "id": "city-benkovac",
@@ -1926,7 +1926,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057727+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446493+00:00"
     },
     {
       "id": "city-biograd-na-moru",
@@ -1943,7 +1943,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057729+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446496+00:00"
     },
     {
       "id": "city-nin",
@@ -1960,7 +1960,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057731+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446498+00:00"
     },
     {
       "id": "city-obrovac",
@@ -1977,7 +1977,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057733+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446501+00:00"
     },
     {
       "id": "city-pag",
@@ -1994,7 +1994,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057735+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446503+00:00"
     },
     {
       "id": "city-zadar",
@@ -2011,7 +2011,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057740+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446508+00:00"
     },
     {
       "id": "city-beli-manastir",
@@ -2028,7 +2028,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057743+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446514+00:00"
     },
     {
       "id": "city-belisce",
@@ -2045,7 +2045,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057748+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446518+00:00"
     },
     {
       "id": "city-dakovo",
@@ -2062,7 +2062,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057750+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446521+00:00"
     },
     {
       "id": "city-donji-miholjac",
@@ -2079,7 +2079,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057752+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446523+00:00"
     },
     {
       "id": "city-nasice",
@@ -2096,7 +2096,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057755+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446526+00:00"
     },
     {
       "id": "city-osijek",
@@ -2113,7 +2113,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057757+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446528+00:00"
     },
     {
       "id": "city-valpovo",
@@ -2130,7 +2130,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057761+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446532+00:00"
     },
     {
       "id": "city-drnis",
@@ -2147,7 +2147,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057763+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446535+00:00"
     },
     {
       "id": "city-knin",
@@ -2164,7 +2164,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057765+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446537+00:00"
     },
     {
       "id": "city-skradin",
@@ -2181,7 +2181,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057767+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446540+00:00"
     },
     {
       "id": "city-sibenik",
@@ -2198,7 +2198,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057769+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446542+00:00"
     },
     {
       "id": "city-vodice",
@@ -2215,7 +2215,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057771+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446545+00:00"
     },
     {
       "id": "city-ilok",
@@ -2232,7 +2232,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057774+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446547+00:00"
     },
     {
       "id": "city-otok",
@@ -2249,7 +2249,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057776+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446550+00:00"
     },
     {
       "id": "city-vinkovci",
@@ -2266,7 +2266,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057778+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446554+00:00"
     },
     {
       "id": "city-vukovar",
@@ -2283,7 +2283,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057782+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446557+00:00"
     },
     {
       "id": "city-zupanja",
@@ -2300,7 +2300,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057784+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446559+00:00"
     },
     {
       "id": "city-hvar",
@@ -2317,7 +2317,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057788+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446563+00:00"
     },
     {
       "id": "city-imotski",
@@ -2334,7 +2334,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057793+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446568+00:00"
     },
     {
       "id": "city-kastela",
@@ -2351,7 +2351,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057796+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446570+00:00"
     },
     {
       "id": "city-komiza",
@@ -2368,7 +2368,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057798+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446573+00:00"
     },
     {
       "id": "city-makarska",
@@ -2385,7 +2385,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057801+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446575+00:00"
     },
     {
       "id": "city-omis",
@@ -2402,7 +2402,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057803+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446578+00:00"
     },
     {
       "id": "city-sinj",
@@ -2419,7 +2419,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057805+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446580+00:00"
     },
     {
       "id": "city-solin",
@@ -2436,7 +2436,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057807+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446585+00:00"
     },
     {
       "id": "city-split",
@@ -2453,7 +2453,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057811+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446589+00:00"
     },
     {
       "id": "city-stari-grad",
@@ -2470,7 +2470,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057814+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446598+00:00"
     },
     {
       "id": "city-supetar",
@@ -2487,7 +2487,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057817+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446601+00:00"
     },
     {
       "id": "city-trogir",
@@ -2504,7 +2504,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057820+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446604+00:00"
     },
     {
       "id": "city-trilj",
@@ -2521,7 +2521,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057823+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446606+00:00"
     },
     {
       "id": "city-vis",
@@ -2538,7 +2538,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057843+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446609+00:00"
     },
     {
       "id": "city-vrlika",
@@ -2555,7 +2555,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057847+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446611+00:00"
     },
     {
       "id": "city-vrgorac",
@@ -2572,7 +2572,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057850+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446614+00:00"
     },
     {
       "id": "city-buje",
@@ -2589,7 +2589,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057852+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446616+00:00"
     },
     {
       "id": "city-buzet",
@@ -2606,7 +2606,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057854+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446619+00:00"
     },
     {
       "id": "city-labin",
@@ -2623,7 +2623,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057856+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446621+00:00"
     },
     {
       "id": "city-novigrad",
@@ -2640,7 +2640,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057859+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446624+00:00"
     },
     {
       "id": "city-pazin",
@@ -2657,7 +2657,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057861+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446626+00:00"
     },
     {
       "id": "city-porec",
@@ -2674,7 +2674,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057864+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446632+00:00"
     },
     {
       "id": "city-pula",
@@ -2691,7 +2691,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057868+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446634+00:00"
     },
     {
       "id": "city-rovinj",
@@ -2708,7 +2708,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057871+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446637+00:00"
     },
     {
       "id": "city-umag",
@@ -2725,7 +2725,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057874+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446641+00:00"
     },
     {
       "id": "city-dubrovnik",
@@ -2742,7 +2742,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057876+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446644+00:00"
     },
     {
       "id": "city-korcula",
@@ -2759,7 +2759,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057879+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446647+00:00"
     },
     {
       "id": "city-metkovic",
@@ -2776,7 +2776,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057881+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446649+00:00"
     },
     {
       "id": "city-opuzen",
@@ -2793,7 +2793,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057883+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446652+00:00"
     },
     {
       "id": "city-ploce",
@@ -2810,7 +2810,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057886+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446655+00:00"
     },
     {
       "id": "city-cakovec",
@@ -2827,7 +2827,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057888+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446657+00:00"
     },
     {
       "id": "city-mursko-sredisce",
@@ -2844,7 +2844,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057890+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446660+00:00"
     },
     {
       "id": "city-prelog",
@@ -2861,7 +2861,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057893+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446662+00:00"
     },
     {
       "id": "city-zagreb",
@@ -2878,7 +2878,7 @@
       "source": "mpudt-jls",
       "sourceTitle": "Kanonski registar gradova PatriaSoul",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.057895+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446667+00:00"
     },
     {
       "id": "quiz-p001",
@@ -2893,7 +2893,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058149+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446930+00:00"
     },
     {
       "id": "quiz-p002",
@@ -2908,7 +2908,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058162+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446944+00:00"
     },
     {
       "id": "quiz-p003",
@@ -2923,7 +2923,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058174+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446956+00:00"
     },
     {
       "id": "quiz-p004",
@@ -2938,7 +2938,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058181+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446964+00:00"
     },
     {
       "id": "quiz-p005",
@@ -2953,7 +2953,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058185+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446969+00:00"
     },
     {
       "id": "quiz-p006",
@@ -2968,7 +2968,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058190+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446974+00:00"
     },
     {
       "id": "quiz-p007",
@@ -2983,7 +2983,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058196+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446982+00:00"
     },
     {
       "id": "quiz-p008",
@@ -2998,7 +2998,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058205+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446991+00:00"
     },
     {
       "id": "quiz-p009",
@@ -3013,7 +3013,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058211+00:00"
+      "updatedAt": "2026-12-23T22:57:17.446998+00:00"
     },
     {
       "id": "quiz-p010",
@@ -3028,7 +3028,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058218+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447006+00:00"
     },
     {
       "id": "quiz-p011",
@@ -3043,7 +3043,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058225+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447014+00:00"
     },
     {
       "id": "quiz-p012",
@@ -3058,7 +3058,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058231+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447020+00:00"
     },
     {
       "id": "quiz-p013",
@@ -3073,7 +3073,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058236+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447026+00:00"
     },
     {
       "id": "quiz-p014",
@@ -3088,7 +3088,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058242+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447032+00:00"
     },
     {
       "id": "quiz-p015",
@@ -3103,7 +3103,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058247+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447038+00:00"
     },
     {
       "id": "quiz-p016",
@@ -3118,7 +3118,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058252+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447044+00:00"
     },
     {
       "id": "quiz-p017",
@@ -3133,7 +3133,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058257+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447049+00:00"
     },
     {
       "id": "quiz-p018",
@@ -3148,7 +3148,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447055+00:00"
     },
     {
       "id": "quiz-p019",
@@ -3163,7 +3163,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058266+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447060+00:00"
     },
     {
       "id": "quiz-p020",
@@ -3178,7 +3178,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058272+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447081+00:00"
     },
     {
       "id": "quiz-p021",
@@ -3193,7 +3193,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058277+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447087+00:00"
     },
     {
       "id": "quiz-p022",
@@ -3208,7 +3208,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058283+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447096+00:00"
     },
     {
       "id": "quiz-p023",
@@ -3223,7 +3223,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058292+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447104+00:00"
     },
     {
       "id": "quiz-p024",
@@ -3238,7 +3238,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058296+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447108+00:00"
     },
     {
       "id": "quiz-p025",
@@ -3253,7 +3253,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058301+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447114+00:00"
     },
     {
       "id": "quiz-p026",
@@ -3268,7 +3268,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058305+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447119+00:00"
     },
     {
       "id": "quiz-p027",
@@ -3283,7 +3283,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058309+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447124+00:00"
     },
     {
       "id": "quiz-p028",
@@ -3298,7 +3298,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058313+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447128+00:00"
     },
     {
       "id": "quiz-p029",
@@ -3313,7 +3313,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058319+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447133+00:00"
     },
     {
       "id": "quiz-p030",
@@ -3328,7 +3328,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058324+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447138+00:00"
     },
     {
       "id": "quiz-p031",
@@ -3343,7 +3343,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058329+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447146+00:00"
     },
     {
       "id": "quiz-p032",
@@ -3358,7 +3358,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058334+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447151+00:00"
     },
     {
       "id": "quiz-p033",
@@ -3373,7 +3373,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058338+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447155+00:00"
     },
     {
       "id": "quiz-p034",
@@ -3388,7 +3388,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058342+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447160+00:00"
     },
     {
       "id": "quiz-p035",
@@ -3403,7 +3403,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058347+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447165+00:00"
     },
     {
       "id": "quiz-p036",
@@ -3418,7 +3418,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058353+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447172+00:00"
     },
     {
       "id": "quiz-p037",
@@ -3433,7 +3433,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058358+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447177+00:00"
     },
     {
       "id": "quiz-p038",
@@ -3448,7 +3448,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058362+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447182+00:00"
     },
     {
       "id": "quiz-p039",
@@ -3463,7 +3463,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058367+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447187+00:00"
     },
     {
       "id": "quiz-p040",
@@ -3478,7 +3478,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058374+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447194+00:00"
     },
     {
       "id": "quiz-p041",
@@ -3493,7 +3493,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058380+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447200+00:00"
     },
     {
       "id": "quiz-p042",
@@ -3508,7 +3508,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058386+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447208+00:00"
     },
     {
       "id": "quiz-p043",
@@ -3523,7 +3523,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058392+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447213+00:00"
     },
     {
       "id": "quiz-p044",
@@ -3538,7 +3538,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058397+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447219+00:00"
     },
     {
       "id": "quiz-p045",
@@ -3553,7 +3553,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058403+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447225+00:00"
     },
     {
       "id": "quiz-p046",
@@ -3568,7 +3568,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058408+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447230+00:00"
     },
     {
       "id": "quiz-p047",
@@ -3583,7 +3583,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058412+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447236+00:00"
     },
     {
       "id": "quiz-p048",
@@ -3598,7 +3598,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058419+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447244+00:00"
     },
     {
       "id": "quiz-p049",
@@ -3613,7 +3613,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058425+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447249+00:00"
     },
     {
       "id": "quiz-p050",
@@ -3628,7 +3628,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058432+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447257+00:00"
     },
     {
       "id": "quiz-p051",
@@ -3643,7 +3643,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058437+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447265+00:00"
     },
     {
       "id": "quiz-p052",
@@ -3658,7 +3658,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058444+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447271+00:00"
     },
     {
       "id": "quiz-p053",
@@ -3673,7 +3673,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058450+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447277+00:00"
     },
     {
       "id": "quiz-p054",
@@ -3688,7 +3688,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058456+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447284+00:00"
     },
     {
       "id": "quiz-p055",
@@ -3703,7 +3703,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058460+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447288+00:00"
     },
     {
       "id": "quiz-p056",
@@ -3718,7 +3718,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058465+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447293+00:00"
     },
     {
       "id": "quiz-p057",
@@ -3733,7 +3733,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058469+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447298+00:00"
     },
     {
       "id": "quiz-p058",
@@ -3748,7 +3748,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058474+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447302+00:00"
     },
     {
       "id": "quiz-p059",
@@ -3763,7 +3763,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058480+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447309+00:00"
     },
     {
       "id": "quiz-p060",
@@ -3778,7 +3778,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058484+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447315+00:00"
     },
     {
       "id": "quiz-p061",
@@ -3793,7 +3793,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058489+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447320+00:00"
     },
     {
       "id": "quiz-p062",
@@ -3808,7 +3808,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058493+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447324+00:00"
     },
     {
       "id": "quiz-p063",
@@ -3823,7 +3823,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058497+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447329+00:00"
     },
     {
       "id": "quiz-p064",
@@ -3838,7 +3838,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058501+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447333+00:00"
     },
     {
       "id": "quiz-p065",
@@ -3853,7 +3853,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058505+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447337+00:00"
     },
     {
       "id": "quiz-p066",
@@ -3868,7 +3868,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058511+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447344+00:00"
     },
     {
       "id": "quiz-p067",
@@ -3883,7 +3883,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058517+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447351+00:00"
     },
     {
       "id": "quiz-p068",
@@ -3898,7 +3898,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058522+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447355+00:00"
     },
     {
       "id": "quiz-p069",
@@ -3913,7 +3913,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058526+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447360+00:00"
     },
     {
       "id": "quiz-p070",
@@ -3928,7 +3928,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058531+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447365+00:00"
     },
     {
       "id": "quiz-p071",
@@ -3943,7 +3943,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058536+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447372+00:00"
     },
     {
       "id": "quiz-p072",
@@ -3958,7 +3958,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058541+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447377+00:00"
     },
     {
       "id": "quiz-p073",
@@ -3973,7 +3973,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058545+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447382+00:00"
     },
     {
       "id": "quiz-p074",
@@ -3988,7 +3988,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058550+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447387+00:00"
     },
     {
       "id": "quiz-p075",
@@ -4003,7 +4003,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058558+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447400+00:00"
     },
     {
       "id": "quiz-p076",
@@ -4018,7 +4018,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058564+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447406+00:00"
     },
     {
       "id": "quiz-p077",
@@ -4033,7 +4033,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058571+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447413+00:00"
     },
     {
       "id": "quiz-p078",
@@ -4048,7 +4048,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058576+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447421+00:00"
     },
     {
       "id": "quiz-p079",
@@ -4063,7 +4063,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058582+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447426+00:00"
     },
     {
       "id": "quiz-p080",
@@ -4078,7 +4078,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058588+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447432+00:00"
     },
     {
       "id": "quiz-p081",
@@ -4093,7 +4093,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058594+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447438+00:00"
     },
     {
       "id": "quiz-p082",
@@ -4108,7 +4108,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058600+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447444+00:00"
     },
     {
       "id": "quiz-p083",
@@ -4123,7 +4123,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058606+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447452+00:00"
     },
     {
       "id": "quiz-p084",
@@ -4138,7 +4138,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058611+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447458+00:00"
     },
     {
       "id": "quiz-p085",
@@ -4153,7 +4153,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058617+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447464+00:00"
     },
     {
       "id": "quiz-p086",
@@ -4168,7 +4168,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058622+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447469+00:00"
     },
     {
       "id": "quiz-p087",
@@ -4183,7 +4183,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058630+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447477+00:00"
     },
     {
       "id": "quiz-p088",
@@ -4198,7 +4198,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058634+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447483+00:00"
     },
     {
       "id": "quiz-p089",
@@ -4213,7 +4213,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058641+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447490+00:00"
     },
     {
       "id": "quiz-p090",
@@ -4228,7 +4228,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058647+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447496+00:00"
     },
     {
       "id": "quiz-p091",
@@ -4243,7 +4243,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058651+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447500+00:00"
     },
     {
       "id": "quiz-p092",
@@ -4258,7 +4258,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058655+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447505+00:00"
     },
     {
       "id": "quiz-p093",
@@ -4273,7 +4273,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058660+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447510+00:00"
     },
     {
       "id": "quiz-p094",
@@ -4288,7 +4288,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058664+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447515+00:00"
     },
     {
       "id": "quiz-p095",
@@ -4303,7 +4303,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058670+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447523+00:00"
     },
     {
       "id": "quiz-p096",
@@ -4318,7 +4318,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058678+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447530+00:00"
     },
     {
       "id": "quiz-p097",
@@ -4333,7 +4333,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058683+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447535+00:00"
     },
     {
       "id": "quiz-p098",
@@ -4348,7 +4348,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058689+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447542+00:00"
     },
     {
       "id": "quiz-p099",
@@ -4363,7 +4363,7 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058695+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447549+00:00"
     },
     {
       "id": "quiz-p100",
@@ -4378,10 +4378,10 @@
       "source": "data.js",
       "sourceTitle": "PatriaSoul centralna baza pitanja",
       "status": "verified",
-      "updatedAt": "2026-12-23T17:18:15.058701+00:00"
+      "updatedAt": "2026-12-23T22:57:17.447555+00:00"
     },
     {
-      "id": "news-0-83208072",
+      "id": "news-0-5936651",
       "type": "vijest",
       "title": "DHMZ-u Hrvatska velika nagrada sigurnosti",
       "content": "Priznanje za doprinos zaštiti ljudi i imovine",
@@ -4395,7 +4395,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-1-74450392",
+      "id": "news-1-97575932",
       "type": "vijest",
       "title": "EUMETSAT predvodi sljedeću generaciju europskih sustava za praćenje vremena i klime",
       "content": "40. obljetnica",
@@ -4409,7 +4409,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-2-91340051",
+      "id": "news-2-40206471",
       "type": "vijest",
       "title": "Projekti u tijeku - Hrvatska zaklada za znanost",
       "content": "Utjecaj klimatskih promjena na fenologiju masline na Jadranu",
@@ -4423,7 +4423,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-3-18737865",
+      "id": "news-3-1379721",
       "type": "vijest",
       "title": "Utjecaj klimatskih promjena na kratkotrajne oborine i turizam na otocima u Hrvatskoj",
       "content": "Rezultati dva nova znanstvena rada",
@@ -4437,7 +4437,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-4-49064528",
+      "id": "news-4-48929686",
       "type": "vijest",
       "title": "Projekti u tijeku - EU fondovi",
       "content": "NERO COST CA 22164 - Europska mreža za ekstremno ponašanje požara",
@@ -4451,7 +4451,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-5-99987228",
+      "id": "news-5-34301875",
       "type": "vijest",
       "title": "Jednostavna javna nabava",
       "content": "Odluka o poništenju: Manji unutarnji i vanjski radovi na DHMZ lokacijama u cijeloj RH - Zamjena stolarije na GMP Maksimir",
@@ -4465,7 +4465,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-6-27293308",
+      "id": "news-6-20785533",
       "type": "vijest",
       "title": "Proračun",
       "content": "Posebni dio financijskog plana za 2026. - 2028., rebalans studeni 2026.",
@@ -4479,7 +4479,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-7-99170527",
+      "id": "news-7-55963785",
       "type": "vijest",
       "title": "Godišnje izvješće o provedbi Provedbenog programa DHMZ-a za 2025. godinu",
       "content": "Strateško planiranje",
@@ -4493,7 +4493,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-8-36137199",
+      "id": "news-8-99797864",
       "type": "vijest",
       "title": "Meteorološki i hidrološki bilten 8/2026.",
       "content": "Mjesečna publikacija DHMZ-a",
@@ -4507,7 +4507,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-9-91505531",
+      "id": "news-9-7878161",
       "type": "vijest",
       "title": "Stiže vrućina",
       "content": "Prve naznake toplinskog vala za vikend",
@@ -4521,7 +4521,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-10-12762482",
+      "id": "news-10-95818360",
       "type": "vijest",
       "title": "Poziv građanima na provjeru podataka u Središnjem registru stanovništva",
       "content": "Digitalna transformacija javne uprave u RH",
@@ -4535,7 +4535,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-11-93320377",
+      "id": "news-11-17099065",
       "type": "vijest",
       "title": "Publikacije",
       "content": "Izvješće o praćenju kvalitete zraka na postajama Državne mreže za trajno praćenje kvalitete zraka u 2025. godini",
@@ -4549,7 +4549,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-12-29339098",
+      "id": "news-12-70455499",
       "type": "vijest",
       "title": "Zapošljavanje",
       "content": "Interni oglas za prijam u državnu službu na neodređeno vrijeme u DHMZ.",
@@ -4563,7 +4563,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-13-83284118",
+      "id": "news-13-44183503",
       "type": "vijest",
       "title": "WMO: Pripremite se za El Niño",
       "content": "Vjerojatnost za razvoj El Niña je 80 %",
@@ -4577,7 +4577,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-14-32923308",
+      "id": "news-14-294915",
       "type": "vijest",
       "title": "Nastavak hidrološke suše",
       "content": "Dunav mjesecima ispod praga suše, podzemne vode blizu minimuma",
@@ -4591,7 +4591,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-15-43133770",
+      "id": "news-15-38467719",
       "type": "vijest",
       "title": "Obavijest o dostupnosti podataka s Centralne integracijske platforme",
       "content": "Meteorološki podaci DHMZ-a na CIP-u",
@@ -4605,7 +4605,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-16-39232730",
+      "id": "news-16-93147103",
       "type": "vijest",
       "title": "Toplinski valovi 2026.: novi rekordi trajanja na šest postaja",
       "content": "Preliminarna analiza toplinskih valova koji mogu djelovati na zdravlje",
@@ -4619,7 +4619,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-17-82766463",
+      "id": "news-17-16141149",
       "type": "vijest",
       "title": "Očekuje se vrlo jak El Niño",
       "content": "Povećan rizik od ekstremnih vremenskih uvjeta 2027.",
@@ -4633,7 +4633,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-18-36575917",
+      "id": "news-18-48912547",
       "type": "vijest",
       "title": "Mali ljetni pojmovnik",
       "content": "Što znače pojmovi toplinski val, toplinski udar, toplinska kupola i pasje vrućine?",
@@ -4647,7 +4647,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-19-70593658",
+      "id": "news-19-44394657",
       "type": "vijest",
       "title": "Sezonska prognoza za ljeto 2026.",
       "content": "Velika vjerojatnost za toplije i suše ljeto",
@@ -4661,7 +4661,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-20-27002755",
+      "id": "news-20-73571755",
       "type": "vijest",
       "title": "Dolazak prvih ovosezonskih vrućina",
       "content": "Posebno priopćenje prognostičara DHMZ-a",
@@ -4675,7 +4675,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-21-73486800",
+      "id": "news-21-46471144",
       "type": "vijest",
       "title": "Analiza ljeta 2026. po tipovima vremena",
       "content": "Praćenje klime",
@@ -4689,7 +4689,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-22-16248921",
+      "id": "news-22-40347034",
       "type": "vijest",
       "title": "Održan ICCED 2026",
       "content": "Dubrovnik okupio čelnike hidrometeoroloških službi srednje Europe",
@@ -4703,7 +4703,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-23-93476147",
+      "id": "news-23-29920703",
       "type": "vijest",
       "title": "Upozorenja za Hrvatsku po županijama",
       "content": "Regionalni prikaz upozorenja zamijenjen županijskim",
@@ -4717,7 +4717,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-24-63641763",
+      "id": "news-24-69132238",
       "type": "vijest",
       "title": "EUMETNET obilježava 30 godina",
       "content": "Tri desetljeća europske meteorološke suradnje",
@@ -4731,7 +4731,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-25-67526594",
+      "id": "news-25-52268296",
       "type": "vijest",
       "title": "Daljnje jačanje El Niña",
       "content": "U velikom dijelu svijeta očekuju se iznadprosječne temperature i promijenjeni obrasci oborina",
@@ -4745,7 +4745,7 @@
       "updatedAt": "2026-11-09T06:58:57.211619+00:00"
     },
     {
-      "id": "news-26-56054997",
+      "id": "news-26-92679921",
       "type": "vijest",
       "title": "Zašto orkanski vjetar u Zagrebu nije isto što i bura u Rijeci?",
       "content": "Usporedba vjetroklima",
@@ -4770,7 +4770,7 @@
       "source": "vjera.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.996261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.380885+00:00"
     },
     {
       "id": "page-duhovnost.html",
@@ -4784,7 +4784,7 @@
       "source": "duhovnost.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.165884+00:00"
     },
     {
       "id": "page-katolicke-vijesti.html",
@@ -4798,7 +4798,7 @@
       "source": "katolicke-vijesti.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.984261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.364885+00:00"
     },
     {
       "id": "page-galerija.html",
@@ -4812,7 +4812,7 @@
       "source": "galerija.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.749261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.166885+00:00"
     },
     {
       "id": "page-priroda.html",
@@ -4826,7 +4826,7 @@
       "source": "priroda.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.992261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.376885+00:00"
     },
     {
       "id": "page-quiz.html",
@@ -4840,7 +4840,7 @@
       "source": "quiz.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.993261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.376885+00:00"
     },
     {
       "id": "page-dijaspora-identitet.html",
@@ -4854,7 +4854,7 @@
       "source": "dijaspora-identitet.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.747277+00:00"
+      "updatedAt": "2026-12-23T22:57:17.164885+00:00"
     },
     {
       "id": "page-kvarner-i-primorje.html",
@@ -4868,7 +4868,7 @@
       "source": "kvarner-i-primorje.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.984261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.365885+00:00"
     },
     {
       "id": "page-BASTINA-UREDNICKI-STANDARD.md",
@@ -4882,7 +4882,7 @@
       "source": "BASTINA-UREDNICKI-STANDARD.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.158981+00:00"
     },
     {
       "id": "page-MEDIJI-UREDNICKI-STANDARD.md",
@@ -4896,7 +4896,7 @@
       "source": "MEDIJI-UREDNICKI-STANDARD.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.158981+00:00"
     },
     {
       "id": "page-index.html",
@@ -4910,7 +4910,7 @@
       "source": "index.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.983261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.364885+00:00"
     },
     {
       "id": "page-knezovi-i-vladari.html",
@@ -4924,7 +4924,7 @@
       "source": "knezovi-i-vladari.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.984261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.364885+00:00"
     },
     {
       "id": "page-127-viroviticka-brigada.html",
@@ -4938,7 +4938,7 @@
       "source": "127-viroviticka-brigada.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.158981+00:00"
     },
     {
       "id": "page-postrojbe.html",
@@ -4952,7 +4952,7 @@
       "source": "postrojbe.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.992261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.375885+00:00"
     },
     {
       "id": "page-svetista.html",
@@ -4966,7 +4966,7 @@
       "source": "svetista.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.996079+00:00"
+      "updatedAt": "2026-12-23T22:57:17.380358+00:00"
     },
     {
       "id": "page-hrvati-u-austriji.html",
@@ -4980,7 +4980,7 @@
       "source": "hrvati-u-austriji.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.750261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.168885+00:00"
     },
     {
       "id": "page-zene-u-domovinskom-ratu.html",
@@ -4994,7 +4994,7 @@
       "source": "zene-u-domovinskom-ratu.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.997479+00:00"
+      "updatedAt": "2026-12-23T22:57:17.382271+00:00"
     },
     {
       "id": "page-grad.html",
@@ -5008,7 +5008,7 @@
       "source": "grad.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.749261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.166885+00:00"
     },
     {
       "id": "page-o-patriasoul.html",
@@ -5022,7 +5022,7 @@
       "source": "o-patriasoul.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.986261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.367885+00:00"
     },
     {
       "id": "page-dijaspora-ostale-drzave.html",
@@ -5036,7 +5036,7 @@
       "source": "dijaspora-ostale-drzave.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.165884+00:00"
     },
     {
       "id": "page-dijaspora-obitelj.html",
@@ -5050,7 +5050,7 @@
       "source": "dijaspora-obitelj.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.165884+00:00"
     },
     {
       "id": "page-operacije.html",
@@ -5064,7 +5064,7 @@
       "source": "operacije.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.986261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.367885+00:00"
     },
     {
       "id": "page-vrijeme.html",
@@ -5078,7 +5078,7 @@
       "source": "vrijeme.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.996261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.380885+00:00"
     },
     {
       "id": "page-funkcije.md",
@@ -5092,7 +5092,7 @@
       "source": "funkcije.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.749261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.166885+00:00"
     },
     {
       "id": "page-slavonija-i-baranja.html",
@@ -5106,7 +5106,7 @@
       "source": "slavonija-i-baranja.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.994786+00:00"
+      "updatedAt": "2026-12-23T22:57:17.378885+00:00"
     },
     {
       "id": "page-domovina.html",
@@ -5120,7 +5120,7 @@
       "source": "domovina.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.165884+00:00"
     },
     {
       "id": "page-dizajn.md",
@@ -5134,7 +5134,7 @@
       "source": "dizajn.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.165884+00:00"
     },
     {
       "id": "page-regionalni-vodic.html",
@@ -5148,7 +5148,7 @@
       "source": "regionalni-vodic.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.993261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.376885+00:00"
     },
     {
       "id": "page-liturgija.html",
@@ -5162,7 +5162,7 @@
       "source": "liturgija.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.984261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.365885+00:00"
     },
     {
       "id": "page-medimurje.html",
@@ -5176,7 +5176,7 @@
       "source": "medimurje.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.985261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.366885+00:00"
     },
     {
       "id": "page-povijest.html",
@@ -5190,7 +5190,7 @@
       "source": "povijest.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.992261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.375885+00:00"
     },
     {
       "id": "page-govori-i-dijalekti.html",
@@ -5204,7 +5204,7 @@
       "source": "govori-i-dijalekti.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.749261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.166885+00:00"
     },
     {
       "id": "page-README.md",
@@ -5218,7 +5218,7 @@
       "source": "README.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.158981+00:00"
     },
     {
       "id": "page-vjera-svjedocanstva.html",
@@ -5232,7 +5232,7 @@
       "source": "vjera-svjedocanstva.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.996261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.380885+00:00"
     },
     {
       "id": "page-bastina.html",
@@ -5246,7 +5246,7 @@
       "source": "bastina.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.747277+00:00"
+      "updatedAt": "2026-12-23T22:57:17.164142+00:00"
     },
     {
       "id": "page-istra.html",
@@ -5260,7 +5260,7 @@
       "source": "istra.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.983261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.364885+00:00"
     },
     {
       "id": "page-profil.html",
@@ -5274,7 +5274,7 @@
       "source": "profil.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.992261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.376885+00:00"
     },
     {
       "id": "page-hrvati-u-italiji.html",
@@ -5288,7 +5288,7 @@
       "source": "hrvati-u-italiji.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.751261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.168885+00:00"
     },
     {
       "id": "page-VJERA-UREDNICKI-STANDARD.md",
@@ -5302,7 +5302,7 @@
       "source": "VJERA-UREDNICKI-STANDARD.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.159885+00:00"
     },
     {
       "id": "page-branitelji.html",
@@ -5316,7 +5316,7 @@
       "source": "branitelji.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.747277+00:00"
+      "updatedAt": "2026-12-23T22:57:17.164142+00:00"
     },
     {
       "id": "page-narodne-nosnje.html",
@@ -5330,7 +5330,7 @@
       "source": "narodne-nosnje.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.985261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.366885+00:00"
     },
     {
       "id": "page-hrvati-u-svicarskoj.html",
@@ -5344,7 +5344,7 @@
       "source": "hrvati-u-svicarskoj.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.751261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.168885+00:00"
     },
     {
       "id": "page-heroji-iz-sjene.html",
@@ -5358,7 +5358,7 @@
       "source": "heroji-iz-sjene.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.750261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.168885+00:00"
     },
     {
       "id": "page-dijaspora-novi-zeland.html",
@@ -5372,7 +5372,7 @@
       "source": "dijaspora-novi-zeland.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.165884+00:00"
     },
     {
       "id": "page-HRVATSKA-STVARA-UREDNICKI-STANDARD.md",
@@ -5386,7 +5386,7 @@
       "source": "HRVATSKA-STVARA-UREDNICKI-STANDARD.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.158981+00:00"
     },
     {
       "id": "page-posavina-i-pokuplje.html",
@@ -5400,7 +5400,7 @@
       "source": "posavina-i-pokuplje.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.992261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.375885+00:00"
     },
     {
       "id": "page-hrvatski-kraljevi.html",
@@ -5414,7 +5414,7 @@
       "source": "hrvatski-kraljevi.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.752261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.169885+00:00"
     },
     {
       "id": "page-dijaspora-jezik-i-skole.html",
@@ -5428,7 +5428,7 @@
       "source": "dijaspora-jezik-i-skole.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.164885+00:00"
     },
     {
       "id": "page-dijaspora-svedska.html",
@@ -5442,7 +5442,7 @@
       "source": "dijaspora-svedska.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.165884+00:00"
     },
     {
       "id": "page-BRANITELJI-UREDNICKI-STANDARD.md",
@@ -5456,7 +5456,7 @@
       "source": "BRANITELJI-UREDNICKI-STANDARD.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.158981+00:00"
     },
     {
       "id": "page-spomenici.html",
@@ -5470,7 +5470,7 @@
       "source": "spomenici.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.994786+00:00"
+      "updatedAt": "2026-12-23T22:57:17.378885+00:00"
     },
     {
       "id": "page-vijesti-admin.html",
@@ -5484,7 +5484,7 @@
       "source": "vijesti-admin.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.996079+00:00"
+      "updatedAt": "2026-12-23T22:57:17.380885+00:00"
     },
     {
       "id": "page-vukovar.html",
@@ -5498,7 +5498,7 @@
       "source": "vukovar.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.996261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.380885+00:00"
     },
     {
       "id": "page-odlikovanja-i-priznanja.html",
@@ -5512,7 +5512,7 @@
       "source": "odlikovanja-i-priznanja.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.986261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.367885+00:00"
     },
     {
       "id": "page-hrvati-u-novom-zelandu.html",
@@ -5526,7 +5526,7 @@
       "source": "hrvati-u-novom-zelandu.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.751261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.168885+00:00"
     },
     {
       "id": "page-svjedocanstva.html",
@@ -5540,7 +5540,7 @@
       "source": "svjedocanstva.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.996079+00:00"
+      "updatedAt": "2026-12-23T22:57:17.380358+00:00"
     },
     {
       "id": "page-srednji-vijek.html",
@@ -5554,7 +5554,7 @@
       "source": "srednji-vijek.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.995558+00:00"
+      "updatedAt": "2026-12-23T22:57:17.379569+00:00"
     },
     {
       "id": "page-mladi-vjera.html",
@@ -5568,7 +5568,7 @@
       "source": "mladi-vjera.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.985261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.366885+00:00"
     },
     {
       "id": "page-biblija.html",
@@ -5582,7 +5582,7 @@
       "source": "biblija.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.747277+00:00"
+      "updatedAt": "2026-12-23T22:57:17.164142+00:00"
     },
     {
       "id": "page-hrvati-u-australiji.html",
@@ -5596,7 +5596,7 @@
       "source": "hrvati-u-australiji.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.750261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.168885+00:00"
     },
     {
       "id": "page-zagorje-i-prigorje.html",
@@ -5610,7 +5610,7 @@
       "source": "zagorje-i-prigorje.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.997479+00:00"
+      "updatedAt": "2026-12-23T22:57:17.382271+00:00"
     },
     {
       "id": "page-izvodaci.html",
@@ -5624,7 +5624,7 @@
       "source": "izvodaci.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.983261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.364885+00:00"
     },
     {
       "id": "page-hrvatska-danas.html",
@@ -5638,7 +5638,7 @@
       "source": "hrvatska-danas.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.751261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.168885+00:00"
     },
     {
       "id": "page-tradicija-i-obicaji.html",
@@ -5652,7 +5652,7 @@
       "source": "tradicija-i-obicaji.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.996079+00:00"
+      "updatedAt": "2026-12-23T22:57:17.380358+00:00"
     },
     {
       "id": "page-urednicka-nacela-dijaspora.html",
@@ -5666,7 +5666,7 @@
       "source": "urednicka-nacela-dijaspora.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.996079+00:00"
+      "updatedAt": "2026-12-23T22:57:17.380358+00:00"
     },
     {
       "id": "page-pjesme-hrvatske.html",
@@ -5680,7 +5680,7 @@
       "source": "pjesme-hrvatske.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.991261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.374885+00:00"
     },
     {
       "id": "page-istinite-price.html",
@@ -5694,7 +5694,7 @@
       "source": "istinite-price.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.983261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.364885+00:00"
     },
     {
       "id": "page-dvorci-utvrde-i-legende.html",
@@ -5708,7 +5708,7 @@
       "source": "dvorci-utvrde-i-legende.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.165884+00:00"
     },
     {
       "id": "page-hrvatski-narodni-preporod.html",
@@ -5722,7 +5722,7 @@
       "source": "hrvatski-narodni-preporod.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.752261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.169885+00:00"
     },
     {
       "id": "page-clanci-i-price.html",
@@ -5736,7 +5736,7 @@
       "source": "clanci-i-price.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.747277+00:00"
+      "updatedAt": "2026-12-23T22:57:17.164885+00:00"
     },
     {
       "id": "page-gradovi.html",
@@ -5750,7 +5750,7 @@
       "source": "gradovi.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.750261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.167885+00:00"
     },
     {
       "id": "page-DOMOVINA-UREDNICKI-STANDARD.md",
@@ -5764,7 +5764,7 @@
       "source": "DOMOVINA-UREDNICKI-STANDARD.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.158981+00:00"
     },
     {
       "id": "page-glazba.html",
@@ -5778,7 +5778,7 @@
       "source": "glazba.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.749261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.166885+00:00"
     },
     {
       "id": "page-admin.html",
@@ -5792,7 +5792,7 @@
       "source": "admin.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.159885+00:00"
     },
     {
       "id": "page-dijaspora-pregled.html",
@@ -5806,7 +5806,7 @@
       "source": "dijaspora-pregled.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.165884+00:00"
     },
     {
       "id": "page-zasto-sam-se-vratio.html",
@@ -5820,7 +5820,7 @@
       "source": "zasto-sam-se-vratio.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.997479+00:00"
+      "updatedAt": "2026-12-23T22:57:17.382271+00:00"
     },
     {
       "id": "page-dijaspora-poduzetnistvo.html",
@@ -5834,7 +5834,7 @@
       "source": "dijaspora-poduzetnistvo.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.165884+00:00"
     },
     {
       "id": "page-vojne-postrojbe-i-njihovi-putevi.html",
@@ -5848,7 +5848,7 @@
       "source": "vojne-postrojbe-i-njihovi-putevi.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.996261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.380885+00:00"
     },
     {
       "id": "page-privatnost.html",
@@ -5862,7 +5862,7 @@
       "source": "privatnost.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.992261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.376885+00:00"
     },
     {
       "id": "page-hrvati-u-argentini.html",
@@ -5876,7 +5876,7 @@
       "source": "hrvati-u-argentini.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.750261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.168885+00:00"
     },
     {
       "id": "page-PORTAL-2.0-ARCHITECTURE.md",
@@ -5890,7 +5890,7 @@
       "source": "PORTAL-2.0-ARCHITECTURE.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.158981+00:00"
     },
     {
       "id": "page-glagoljica.html",
@@ -5904,7 +5904,7 @@
       "source": "glagoljica.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.749261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.166885+00:00"
     },
     {
       "id": "page-obitelj-vjera.html",
@@ -5918,7 +5918,7 @@
       "source": "obitelj-vjera.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.986261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.367885+00:00"
     },
     {
       "id": "page-lika-i-gorski-kotar.html",
@@ -5932,7 +5932,7 @@
       "source": "lika-i-gorski-kotar.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.984261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.365885+00:00"
     },
     {
       "id": "page-struktura.md",
@@ -5946,7 +5946,7 @@
       "source": "struktura.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.995558+00:00"
+      "updatedAt": "2026-12-23T22:57:17.379569+00:00"
     },
     {
       "id": "page-newsletter.html",
@@ -5960,7 +5960,7 @@
       "source": "newsletter.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.986261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.367885+00:00"
     },
     {
       "id": "page-bitke-i-vojna-povijest.html",
@@ -5974,7 +5974,7 @@
       "source": "bitke-i-vojna-povijest.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.747277+00:00"
+      "updatedAt": "2026-12-23T22:57:17.164142+00:00"
     },
     {
       "id": "page-portal-domovina.html",
@@ -5988,7 +5988,7 @@
       "source": "portal-domovina.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.992261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.375885+00:00"
     },
     {
       "id": "page-brani-svoj-grad.html",
@@ -6002,7 +6002,7 @@
       "source": "brani-svoj-grad.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.747277+00:00"
+      "updatedAt": "2026-12-23T22:57:17.164142+00:00"
     },
     {
       "id": "page-cookie-banner.html",
@@ -6016,7 +6016,7 @@
       "source": "cookie-banner.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.747277+00:00"
+      "updatedAt": "2026-12-23T22:57:17.164885+00:00"
     },
     {
       "id": "page-404.html",
@@ -6030,7 +6030,7 @@
       "source": "404.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.158981+00:00"
     },
     {
       "id": "page-dijaspora-francuska.html",
@@ -6044,7 +6044,7 @@
       "source": "dijaspora-francuska.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.747277+00:00"
+      "updatedAt": "2026-12-23T22:57:17.164885+00:00"
     },
     {
       "id": "page-dijaspora-povratak.html",
@@ -6058,7 +6058,7 @@
       "source": "dijaspora-povratak.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.165884+00:00"
     },
     {
       "id": "page-molitve.html",
@@ -6072,7 +6072,7 @@
       "source": "molitve.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.985261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.366885+00:00"
     },
     {
       "id": "page-hrvatska-stvara.html",
@@ -6086,7 +6086,7 @@
       "source": "hrvatska-stvara.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.751261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.169885+00:00"
     },
     {
       "id": "page-VJERA-AUDIT-2026-09.md",
@@ -6100,7 +6100,7 @@
       "source": "VJERA-AUDIT-2026-09.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.159885+00:00"
     },
     {
       "id": "page-povijesne-osobe.html",
@@ -6114,7 +6114,7 @@
       "source": "povijesne-osobe.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.992261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.375885+00:00"
     },
     {
       "id": "page-prijava.html",
@@ -6128,7 +6128,7 @@
       "source": "prijava.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.992261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.375885+00:00"
     },
     {
       "id": "page-UREDNICKI-STANDARD-PATRIASOUL.md",
@@ -6142,7 +6142,7 @@
       "source": "UREDNICKI-STANDARD-PATRIASOUL.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.159885+00:00"
     },
     {
       "id": "page-hrvati-u-cileu.html",
@@ -6156,7 +6156,7 @@
       "source": "hrvati-u-cileu.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.750261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.168885+00:00"
     },
     {
       "id": "page-krajevi-i-geografija.html",
@@ -6170,7 +6170,7 @@
       "source": "krajevi-i-geografija.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.984261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.364885+00:00"
     },
     {
       "id": "page-video.html",
@@ -6184,7 +6184,7 @@
       "source": "video.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.996079+00:00"
+      "updatedAt": "2026-12-23T22:57:17.380358+00:00"
     },
     {
       "id": "page-dijaspora-povijest-iseljavanja.html",
@@ -6198,7 +6198,7 @@
       "source": "dijaspora-povijest-iseljavanja.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.165884+00:00"
     },
     {
       "id": "page-STATUS-PROJEKTA.md",
@@ -6212,7 +6212,7 @@
       "source": "STATUS-PROJEKTA.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.158981+00:00"
     },
     {
       "id": "page-podravina-i-bilogora.html",
@@ -6226,7 +6226,7 @@
       "source": "podravina-i-bilogora.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.992261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.375885+00:00"
     },
     {
       "id": "page-hrvati-u-kanadi.html",
@@ -6240,7 +6240,7 @@
       "source": "hrvati-u-kanadi.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.751261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.168885+00:00"
     },
     {
       "id": "page-dijaspora-domovinski-rat.html",
@@ -6254,7 +6254,7 @@
       "source": "dijaspora-domovinski-rat.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.747277+00:00"
+      "updatedAt": "2026-12-23T22:57:17.164885+00:00"
     },
     {
       "id": "page-glazbala.html",
@@ -6268,7 +6268,7 @@
       "source": "glazbala.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.749261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.166885+00:00"
     },
     {
       "id": "page-search.html",
@@ -6282,7 +6282,7 @@
       "source": "search.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.994786+00:00"
+      "updatedAt": "2026-12-23T22:57:17.378526+00:00"
     },
     {
       "id": "page-FAZE-1-2-ZAVRSENO.md",
@@ -6296,7 +6296,7 @@
       "source": "FAZE-1-2-ZAVRSENO.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.158981+00:00"
     },
     {
       "id": "page-modal.html",
@@ -6310,7 +6310,7 @@
       "source": "modal.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.985261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.366885+00:00"
     },
     {
       "id": "page-dijaspora-mladi.html",
@@ -6324,7 +6324,7 @@
       "source": "dijaspora-mladi.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.165884+00:00"
     },
     {
       "id": "page-gastronomija.html",
@@ -6338,7 +6338,7 @@
       "source": "gastronomija.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.749261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.166885+00:00"
     },
     {
       "id": "page-POVIJEST-UREDNICKI-STANDARD.md",
@@ -6352,7 +6352,7 @@
       "source": "POVIJEST-UREDNICKI-STANDARD.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.158981+00:00"
     },
     {
       "id": "page-svetci.html",
@@ -6366,7 +6366,7 @@
       "source": "svetci.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.996079+00:00"
+      "updatedAt": "2026-12-23T22:57:17.380358+00:00"
     },
     {
       "id": "page-lijecnici-i-sanitetsko-osoblje.html",
@@ -6380,7 +6380,7 @@
       "source": "lijecnici-i-sanitetsko-osoblje.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.984261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.365885+00:00"
     },
     {
       "id": "page-hos.html",
@@ -6394,7 +6394,7 @@
       "source": "hos.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.750261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.168885+00:00"
     },
     {
       "id": "page-price-o-prezivljavanju-i-logorima.html",
@@ -6408,7 +6408,7 @@
       "source": "price-o-prezivljavanju-i-logorima.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.992261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.375885+00:00"
     },
     {
       "id": "page-vijesti.html",
@@ -6422,7 +6422,7 @@
       "source": "vijesti.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.996079+00:00"
+      "updatedAt": "2026-12-23T22:57:17.380885+00:00"
     },
     {
       "id": "page-dalmacija.html",
@@ -6436,7 +6436,7 @@
       "source": "dalmacija.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.747277+00:00"
+      "updatedAt": "2026-12-23T22:57:17.164885+00:00"
     },
     {
       "id": "page-habsburško-razdoblje.html",
@@ -6450,7 +6450,7 @@
       "source": "habsburško-razdoblje.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.750261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.168885+00:00"
     },
     {
       "id": "page-domovinski-rat.html",
@@ -6464,7 +6464,7 @@
       "source": "domovinski-rat.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.165884+00:00"
     },
     {
       "id": "page-evandelje.html",
@@ -6478,7 +6478,7 @@
       "source": "evandelje.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.166885+00:00"
     },
     {
       "id": "page-stvaranje-moderne-hrvatske.html",
@@ -6492,7 +6492,7 @@
       "source": "stvaranje-moderne-hrvatske.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.995558+00:00"
+      "updatedAt": "2026-12-23T22:57:17.379569+00:00"
     },
     {
       "id": "page-CHANGELOG-2026.md",
@@ -6506,7 +6506,7 @@
       "source": "CHANGELOG-2026.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.158981+00:00"
     },
     {
       "id": "page-o-nama.html",
@@ -6520,7 +6520,7 @@
       "source": "o-nama.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.986261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.367885+00:00"
     },
     {
       "id": "page-kontakt.html",
@@ -6534,7 +6534,7 @@
       "source": "kontakt.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.984261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.364885+00:00"
     },
     {
       "id": "page-antika-i-dolazak-hrvata.html",
@@ -6548,7 +6548,7 @@
       "source": "antika-i-dolazak-hrvata.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.747112+00:00"
+      "updatedAt": "2026-12-23T22:57:17.163860+00:00"
     },
     {
       "id": "page-dijaspora-koja-je-stala-u-obranu.html",
@@ -6562,7 +6562,7 @@
       "source": "dijaspora-koja-je-stala-u-obranu.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.164885+00:00"
     },
     {
       "id": "page-hrvati-u-sad.html",
@@ -6576,7 +6576,7 @@
       "source": "hrvati-u-sad.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.751261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.168885+00:00"
     },
     {
       "id": "page-dijaspora-irska.html",
@@ -6590,7 +6590,7 @@
       "source": "dijaspora-irska.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.747277+00:00"
+      "updatedAt": "2026-12-23T22:57:17.164885+00:00"
     },
     {
       "id": "page-footer.html",
@@ -6604,7 +6604,7 @@
       "source": "footer.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.749261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.166885+00:00"
     },
     {
       "id": "page-dijaspora-udruge.html",
@@ -6618,7 +6618,7 @@
       "source": "dijaspora-udruge.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.165884+00:00"
     },
     {
       "id": "page-brigade.html",
@@ -6632,7 +6632,7 @@
       "source": "brigade.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.747277+00:00"
+      "updatedAt": "2026-12-23T22:57:17.164885+00:00"
     },
     {
       "id": "page-plan-razvoja.md",
@@ -6646,7 +6646,7 @@
       "source": "plan-razvoja.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.991261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.374885+00:00"
     },
     {
       "id": "page-rang-lista.html",
@@ -6660,7 +6660,7 @@
       "source": "rang-lista.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.993261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.376885+00:00"
     },
     {
       "id": "page-blagdani.html",
@@ -6674,7 +6674,7 @@
       "source": "blagdani.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.747277+00:00"
+      "updatedAt": "2026-12-23T22:57:17.164142+00:00"
     },
     {
       "id": "page-hrvatska-povijest.html",
@@ -6688,7 +6688,7 @@
       "source": "hrvatska-povijest.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.751261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.169885+00:00"
     },
     {
       "id": "page-dijaspora-podrucja.html",
@@ -6702,7 +6702,7 @@
       "source": "dijaspora-podrucja.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.165884+00:00"
     },
     {
       "id": "page-IMAGES-LICENSES.md",
@@ -6716,7 +6716,7 @@
       "source": "IMAGES-LICENSES.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.158981+00:00"
     },
     {
       "id": "page-duel.html",
@@ -6730,7 +6730,7 @@
       "source": "duel.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.748261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.165884+00:00"
     },
     {
       "id": "page-sakramenti.html",
@@ -6744,7 +6744,7 @@
       "source": "sakramenti.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.993261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.377885+00:00"
     },
     {
       "id": "page-hrvatska.html",
@@ -6758,7 +6758,7 @@
       "source": "hrvatska.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.751261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.169885+00:00"
     },
     {
       "id": "page-IGRA-UREDNICKI-STANDARD.md",
@@ -6772,7 +6772,7 @@
       "source": "IGRA-UREDNICKI-STANDARD.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.158981+00:00"
     },
     {
       "id": "page-sakralna-bastina.html",
@@ -6786,7 +6786,7 @@
       "source": "sakralna-bastina.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.993261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.377885+00:00"
     },
     {
       "id": "page-svetac-dana.html",
@@ -6800,7 +6800,7 @@
       "source": "svetac-dana.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.996079+00:00"
+      "updatedAt": "2026-12-23T22:57:17.380358+00:00"
     },
     {
       "id": "page-hrvatska-i-dijaspora.html",
@@ -6814,7 +6814,7 @@
       "source": "hrvatska-i-dijaspora.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.751261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.168885+00:00"
     },
     {
       "id": "page-HRVATSKA-I-DIJASPORA-UREDNICKI-STANDARD.md",
@@ -6828,7 +6828,7 @@
       "source": "HRVATSKA-I-DIJASPORA-UREDNICKI-STANDARD.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.158981+00:00"
     },
     {
       "id": "page-20-stoljece.html",
@@ -6842,7 +6842,7 @@
       "source": "20-stoljece.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.742553+00:00"
+      "updatedAt": "2026-12-23T22:57:17.158981+00:00"
     },
     {
       "id": "page-krunica.html",
@@ -6856,7 +6856,7 @@
       "source": "krunica.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.984261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.365885+00:00"
     },
     {
       "id": "page-hrvati-u-njemackoj.html",
@@ -6870,7 +6870,7 @@
       "source": "hrvati-u-njemackoj.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.751261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.168885+00:00"
     },
     {
       "id": "page-ai-README.md",
@@ -6884,7 +6884,7 @@
       "source": "ai/README.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.746261+00:00"
+      "updatedAt": "2026-12-23T22:57:17.162884+00:00"
     },
     {
       "id": "page-pages-vjera-index.html",
@@ -6898,7 +6898,7 @@
       "source": "pages/vjera/index.html",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.987269+00:00"
+      "updatedAt": "2026-12-23T22:57:17.368707+00:00"
     },
     {
       "id": "page-scripts-patriasoul-portal-README.md",
@@ -6912,7 +6912,7 @@
       "source": "scripts/patriasoul-portal/README.md",
       "sourceTitle": "PatriaSoul portal",
       "status": "published",
-      "updatedAt": "2026-12-23T17:18:14.994601+00:00"
+      "updatedAt": "2026-12-23T22:57:17.378263+00:00"
     }
   ]
 }
