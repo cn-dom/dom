@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-09T06:58:57.211619+00:00",
+  "updatedAt": "2026-12-26T20:37:17.359955+00:00",
   "editorialModel": "patriasoul-news-engine-2",
   "sourceCounts": {
     "vlada": 0,
@@ -8,7 +8,7 @@
     "mzom": 0,
     "mpgi": 0,
     "mints": 0,
-    "dhmz": 55,
+    "dhmz": 46,
     "mpudt": 0,
     "zakonodavstvo": 0,
     "dzs-stanovnistvo": 0,
@@ -19,12 +19,12 @@
     "vlada": {
       "status": "ERROR",
       "items": 0,
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "error": "<urlopen error timed out>"
     },
     "branitelji": {
       "status": "ERROR",
       "items": 0,
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "error": "<urlopen error timed out>"
     },
     "sabor": {
       "status": "ERROR",
@@ -34,66 +34,63 @@
     "mzom": {
       "status": "ERROR",
       "items": 0,
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "error": "<urlopen error timed out>"
     },
     "mpgi": {
       "status": "ERROR",
       "items": 0,
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "error": "<urlopen error timed out>"
     },
     "mints": {
       "status": "ERROR",
       "items": 0,
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "error": "<urlopen error timed out>"
     },
     "dhmz": {
       "status": "OK",
-      "items": 55
+      "items": 46
     },
     "mpudt": {
       "status": "ERROR",
       "items": 0,
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "error": "<urlopen error timed out>"
     },
     "zakonodavstvo": {
       "status": "ERROR",
       "items": 0,
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "error": "<urlopen error timed out>"
     },
     "dzs-stanovnistvo": {
-      "status": "ERROR",
-      "items": 0,
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "status": "EMPTY",
+      "items": 0
     },
     "dzs-bdp": {
-      "status": "ERROR",
-      "items": 0,
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "status": "EMPTY",
+      "items": 0
     },
     "dzs-gradevinarstvo": {
-      "status": "ERROR",
-      "items": 0,
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "status": "EMPTY",
+      "items": 0
     }
   },
   "healthSummary": {
     "configured": 12,
     "ok": 1,
-    "empty": 0,
-    "error": 11
+    "empty": 3,
+    "error": 8
   },
   "errors": [
-    "vlada: <urlopen error [Errno 104] Connection reset by peer>",
-    "branitelji: <urlopen error [Errno 104] Connection reset by peer>",
+    "vlada: <urlopen error timed out>",
+    "branitelji: <urlopen error timed out>",
     "sabor: HTTP Error 404: Not Found",
-    "mzom: <urlopen error [Errno 104] Connection reset by peer>",
-    "mpgi: <urlopen error [Errno 104] Connection reset by peer>",
-    "mints: <urlopen error [Errno 104] Connection reset by peer>",
-    "mpudt: <urlopen error [Errno 104] Connection reset by peer>",
-    "zakonodavstvo: <urlopen error [Errno 104] Connection reset by peer>",
-    "dzs-stanovnistvo: <urlopen error [Errno 104] Connection reset by peer>",
-    "dzs-bdp: <urlopen error [Errno 104] Connection reset by peer>",
-    "dzs-gradevinarstvo: <urlopen error [Errno 104] Connection reset by peer>"
+    "mzom: <urlopen error timed out>",
+    "mpgi: <urlopen error timed out>",
+    "mints: <urlopen error timed out>",
+    "mpudt: <urlopen error timed out>",
+    "zakonodavstvo: <urlopen error timed out>",
+    "dzs-stanovnistvo: feed nema prepoznate stavke",
+    "dzs-bdp: feed nema prepoznate stavke",
+    "dzs-gradevinarstvo: feed nema prepoznate stavke"
   ],
   "items": [
     {
@@ -113,6 +110,24 @@
       "originalSummary": "Priznanje za doprinos zaštiti ljudi i imovine",
       "editorialStatus": "rss",
       "id": "55cda822be37"
+    },
+    {
+      "title": "U znaku velikih obljetnica",
+      "summary": "DHMZ-ov kalendar za 2027.",
+      "link": "//meteo.hr/objave_najave_natjecaji.php?section=onn¶m=objave&el=zanimljivosti&daj=zn16122026",
+      "date": "Wed, 16 Dec 2026",
+      "source": "Državni hidrometeorološki zavod",
+      "sourceId": "dhmz",
+      "category": "povijest",
+      "tags": [
+        "povijest"
+      ],
+      "locations": [],
+      "importance": 48,
+      "originalTitle": "U znaku velikih obljetnica",
+      "originalSummary": "DHMZ-ov kalendar za 2027.",
+      "editorialStatus": "rss",
+      "id": "e4cbe7574b4c"
     },
     {
       "title": "EUMETSAT predvodi sljedeću generaciju europskih sustava za praćenje vremena i klime",
@@ -168,38 +183,20 @@
       "id": "2f502643bcf4"
     },
     {
-      "title": "Projekti u tijeku - EU fondovi",
-      "summary": "NERO COST CA 22164 - Europska mreža za ekstremno ponašanje požara",
-      "link": "//meteo.hr/istrazivanje.php?section=projekti¶m=projekti_u_tijeku&el=NERO",
-      "date": "Wed, 29 Apr 2026",
-      "source": "Državni hidrometeorološki zavod",
-      "sourceId": "dhmz",
-      "category": "svijet",
-      "tags": [
-        "svijet"
-      ],
-      "locations": [],
-      "importance": 44,
-      "originalTitle": "Projekti u tijeku - EU fondovi",
-      "originalSummary": "NERO COST CA 22164 - Europska mreža za ekstremno ponašanje požara",
-      "editorialStatus": "rss",
-      "id": "bdd089903f74"
-    },
-    {
-      "title": "Jednostavna javna nabava",
-      "summary": "Odluka o poništenju: Manji unutarnji i vanjski radovi na DHMZ lokacijama u cijeloj RH - Zamjena stolarije na GMP Maksimir",
-      "link": "//klima.hr/razno/natjecaji/ZN-2026-JD-6_odluka_ponistenje.pdf",
-      "date": "Tue, 26 May 2026",
+      "title": "Učenici u ulozi istraživača",
+      "summary": "IMI i DHMZ predstavili projekt građanske znanosti o kvaliteti zraka",
+      "link": "//meteo.hr/objave_najave_natjecaji.php?section=onn¶m=objave&el=priopcenja&daj=pr09122026",
+      "date": "Wed, 9 Dec 2026",
       "source": "Državni hidrometeorološki zavod",
       "sourceId": "dhmz",
       "category": "domovina",
       "tags": [],
       "locations": [],
       "importance": 43,
-      "originalTitle": "Jednostavna javna nabava",
-      "originalSummary": "Odluka o poništenju: Manji unutarnji i vanjski radovi na DHMZ lokacijama u cijeloj RH - Zamjena stolarije na GMP Maksimir",
+      "originalTitle": "Učenici u ulozi istraživača",
+      "originalSummary": "IMI i DHMZ predstavili projekt građanske znanosti o kvaliteti zraka",
       "editorialStatus": "rss",
-      "id": "791cfa31f9f4"
+      "id": "c5c7de94744f"
     },
     {
       "title": "Proračun",
@@ -234,20 +231,36 @@
       "id": "c8a26a75dab0"
     },
     {
-      "title": "Meteorološki i hidrološki bilten 8/2026.",
-      "summary": "Mjesečna publikacija DHMZ-a",
-      "link": "//meteo.hr/proizvodi.php?section=publikacije¶m=publikacije_publikacije_dhmz&el=bilteni",
-      "date": "Wed, 14 Oct 2026",
+      "title": "Jednostavna javna nabava",
+      "summary": "Predmet nabave: Godišnji servis klima uređaja industrijskog tipa na MRC Goli i Debeljak",
+      "link": "//klima.hr/razno/natjecaji/05-2026-JD-60_dokumentacija.zip",
+      "date": "Wed, 22 Jul 2026",
       "source": "Državni hidrometeorološki zavod",
       "sourceId": "dhmz",
       "category": "domovina",
       "tags": [],
       "locations": [],
       "importance": 40,
-      "originalTitle": "Meteorološki i hidrološki bilten 7/2026.",
-      "originalSummary": "Mjesečna publikacija DHMZ-a",
+      "originalTitle": "Jednostavna javna nabava",
+      "originalSummary": "Predmet nabave: Godišnji servis klima uređaja industrijskog tipa na MRC Goli i Debeljak",
       "editorialStatus": "rss",
-      "id": "91eb64c7e57c"
+      "id": "81f30384367d"
+    },
+    {
+      "title": "Jedan dan u operativi",
+      "summary": "Kroz objektiv prognostičara DHMZ-a",
+      "link": "//meteo.hr/objave_najave_natjecaji.php?section=onn¶m=objave&el=priopcenja&daj=pr24112026",
+      "date": "Tue, 24 Nov 2026",
+      "source": "Državni hidrometeorološki zavod",
+      "sourceId": "dhmz",
+      "category": "domovina",
+      "tags": [],
+      "locations": [],
+      "importance": 40,
+      "originalTitle": "Jedan dan u operativi",
+      "originalSummary": "Kroz objektiv prognostičara DHMZ-a",
+      "editorialStatus": "rss",
+      "id": "b4150a864f7a"
     },
     {
       "title": "Stiže vrućina",
@@ -266,6 +279,22 @@
       "id": "db27ca569830"
     },
     {
+      "title": "Promjena vremena u martinjskom tjednu",
+      "summary": "Priopćenje prognostičara DHMZ-a",
+      "link": "//meteo.hr/objave_najave_natjecaji.php?section=onn¶m=objave&el=priopcenja&daj=pr10112026",
+      "date": "Tue, 10 Nov 2026",
+      "source": "Državni hidrometeorološki zavod",
+      "sourceId": "dhmz",
+      "category": "domovina",
+      "tags": [],
+      "locations": [],
+      "importance": 40,
+      "originalTitle": "Promjena vremena u martinjskom tjednu",
+      "originalSummary": "Priopćenje prognostičara DHMZ-a",
+      "editorialStatus": "rss",
+      "id": "f9120d3d1163"
+    },
+    {
       "title": "Poziv građanima na provjeru podataka u Središnjem registru stanovništva",
       "summary": "Digitalna transformacija javne uprave u RH",
       "link": "//meteo.hr/objave_najave_natjecaji.php?section=onn¶m=objave&el=priopcenja&daj=pr01092026",
@@ -282,36 +311,20 @@
       "id": "d3a304821257"
     },
     {
-      "title": "Publikacije",
-      "summary": "Izvješće o praćenju kvalitete zraka na postajama Državne mreže za trajno praćenje kvalitete zraka u 2025. godini",
-      "link": "//meteo.hr/kz/modeliranje/izvjesce_2025_kvaliteta_zraka.pdf",
-      "date": "Thu, 7 May 2026",
+      "title": "Očekuje nas ponovo toplija zima",
+      "summary": "Sezonska prognoza za zimu 2026./27.",
+      "link": "//meteo.hr/objave_najave_natjecaji.php?section=onn¶m=objave&el=priopcenja&daj=pr01122026",
+      "date": "Tue, 1 Dec 2026",
       "source": "Državni hidrometeorološki zavod",
       "sourceId": "dhmz",
       "category": "domovina",
       "tags": [],
       "locations": [],
       "importance": 40,
-      "originalTitle": "Publikacije",
-      "originalSummary": "Izvješće o praćenju kvalitete zraka na postajama Državne mreže za trajno praćenje kvalitete zraka u 2025. godini",
+      "originalTitle": "Očekuje nas ponovo toplija zima",
+      "originalSummary": "Sezonska prognoza za zimu 2026./27.",
       "editorialStatus": "rss",
-      "id": "b1f7d8687bc9"
-    },
-    {
-      "title": "Zapošljavanje",
-      "summary": "Interni oglas za prijam u državnu službu na neodređeno vrijeme u DHMZ.",
-      "link": "//klima.hr/razno/natjecaji/obavijest_objavljeni_natjecaji_07082026.pdf",
-      "date": "Thu, 6 Aug 2026",
-      "source": "Državni hidrometeorološki zavod",
-      "sourceId": "dhmz",
-      "category": "domovina",
-      "tags": [],
-      "locations": [],
-      "importance": 40,
-      "originalTitle": "Zapošljavanje",
-      "originalSummary": "Interni oglas za prijam u državnu službu na neodređeno vrijeme u DHMZ.",
-      "editorialStatus": "rss",
-      "id": "4528a35c5cb7"
+      "id": "b24d2f5e1686"
     },
     {
       "title": "WMO: Pripremite se za El Niño",
@@ -330,6 +343,38 @@
       "id": "02ef88d8fa89"
     },
     {
+      "title": "Zapošljavanje",
+      "summary": "Javni natječaji za prijam u državnu službu na neodređeno vrijeme u DHMZ za ukupno tri izvršitelja te javni natječaj za prijam u državnu službu na određeno vrijeme za ukupno jednog izvršitelja.",
+      "link": "//klima.hr/razno/natjecaji/obavijest_objavljeni_natjecaji_03072026.pdf",
+      "date": "Thu, 2 Jul 2026",
+      "source": "Državni hidrometeorološki zavod",
+      "sourceId": "dhmz",
+      "category": "domovina",
+      "tags": [],
+      "locations": [],
+      "importance": 40,
+      "originalTitle": "Zapošljavanje",
+      "originalSummary": "Javni natječaji za prijam u državnu službu na neodređeno vrijeme u DHMZ za ukupno tri izvršitelja te javni natječaj za prijam u državnu službu na određeno vrijeme za ukupno jednog izvršitelja.",
+      "editorialStatus": "rss",
+      "id": "5e2992a2431f"
+    },
+    {
+      "title": "Postupna obnova dostupnosti podataka s Centralne integracijske platforme",
+      "summary": "Meteorološki podaci na CIP-u",
+      "link": "//meteo.hr/objave_najave_natjecaji.php?section=onn¶m=objave&el=priopcenja&daj=pr19112026",
+      "date": "Thu, 19 Nov 2026",
+      "source": "Državni hidrometeorološki zavod",
+      "sourceId": "dhmz",
+      "category": "domovina",
+      "tags": [],
+      "locations": [],
+      "importance": 40,
+      "originalTitle": "Postupna obnova dostupnosti podataka s Centralne integracijske platforme",
+      "originalSummary": "Meteorološki podaci na CIP-u",
+      "editorialStatus": "rss",
+      "id": "9279e0454fc9"
+    },
+    {
       "title": "Nastavak hidrološke suše",
       "summary": "Dunav mjesecima ispod praga suše, podzemne vode blizu minimuma",
       "link": "//meteo.hr/objave_najave_natjecaji.php?section=onn¶m=objave&el=priopcenja&daj=pr03082026",
@@ -344,22 +389,6 @@
       "originalSummary": "Dunav mjesecima ispod praga suše, podzemne vode blizu minimuma",
       "editorialStatus": "rss",
       "id": "340b0559fdcd"
-    },
-    {
-      "title": "Obavijest o dostupnosti podataka s Centralne integracijske platforme",
-      "summary": "Meteorološki podaci DHMZ-a na CIP-u",
-      "link": "//meteo.hr/objave_najave_natjecaji.php?section=onn¶m=objave&el=priopcenja&daj=pr21092026",
-      "date": "Mon, 21 Sep 2026",
-      "source": "Državni hidrometeorološki zavod",
-      "sourceId": "dhmz",
-      "category": "domovina",
-      "tags": [],
-      "locations": [],
-      "importance": 40,
-      "originalTitle": "Obavijest o dostupnosti podataka s Centralne integracijske platforme",
-      "originalSummary": "Meteorološki podaci DHMZ-a na CIP-u",
-      "editorialStatus": "rss",
-      "id": "cf49160f29d8"
     },
     {
       "title": "Toplinski valovi 2026.: novi rekordi trajanja na šest postaja",
@@ -378,6 +407,22 @@
       "id": "6cf23cd05e19"
     },
     {
+      "title": "Meteorološki i hidrološki bilten 10/2026.",
+      "summary": "Mjesečna publikacija DHMZ-a",
+      "link": "//meteo.hr/proizvodi.php?section=publikacije¶m=publikacije_publikacije_dhmz&el=bilteni",
+      "date": "Mon, 14 Dec 2026",
+      "source": "Državni hidrometeorološki zavod",
+      "sourceId": "dhmz",
+      "category": "domovina",
+      "tags": [],
+      "locations": [],
+      "importance": 40,
+      "originalTitle": "Meteorološki i hidrološki bilten 7/2026.",
+      "originalSummary": "Mjesečna publikacija DHMZ-a",
+      "editorialStatus": "rss",
+      "id": "91eb64c7e57c"
+    },
+    {
       "title": "Očekuje se vrlo jak El Niño",
       "summary": "Povećan rizik od ekstremnih vremenskih uvjeta 2027.",
       "link": "//meteo.hr/objave_najave_natjecaji.php?section=onn¶m=objave&el=priopcenja&daj=pr04092026",
@@ -392,6 +437,22 @@
       "originalSummary": "Povećan rizik od ekstremnih vremenskih uvjeta 2027.",
       "editorialStatus": "rss",
       "id": "b514b2ec0fb7"
+    },
+    {
+      "title": "Rekordni El Niño nastavit će se barem do ožujka 2027.",
+      "summary": "Priopćenje Svjetske meteorološke organizacija (WMO)",
+      "link": "//meteo.hr/objave_najave_natjecaji.php?section=onn¶m=objave&el=priopcenja&daj=pr04122026",
+      "date": "Fri, 4 Dec 2026",
+      "source": "Državni hidrometeorološki zavod",
+      "sourceId": "dhmz",
+      "category": "domovina",
+      "tags": [],
+      "locations": [],
+      "importance": 40,
+      "originalTitle": "Rekordni El Niño nastavit će se barem do ožujka 2027.",
+      "originalSummary": "Priopćenje Svjetske meteorološke organizacija (WMO)",
+      "editorialStatus": "rss",
+      "id": "10eb68247bde"
     },
     {
       "title": "Mali ljetni pojmovnik",
@@ -410,38 +471,6 @@
       "id": "80490fb3e3c9"
     },
     {
-      "title": "Sezonska prognoza za ljeto 2026.",
-      "summary": "Velika vjerojatnost za toplije i suše ljeto",
-      "link": "//meteo.hr/objave_najave_natjecaji.php?section=onn¶m=objave&el=priopcenja&daj=pr29052026",
-      "date": "Fri, 29 May 2026",
-      "source": "Državni hidrometeorološki zavod",
-      "sourceId": "dhmz",
-      "category": "domovina",
-      "tags": [],
-      "locations": [],
-      "importance": 40,
-      "originalTitle": "Sezonska prognoza za ljeto 2026.",
-      "originalSummary": "Velika vjerojatnost za toplije i suše ljeto",
-      "editorialStatus": "rss",
-      "id": "8457fe21da41"
-    },
-    {
-      "title": "Dolazak prvih ovosezonskih vrućina",
-      "summary": "Posebno priopćenje prognostičara DHMZ-a",
-      "link": "//meteo.hr/objave_najave_natjecaji.php?section=onn¶m=objave&el=priopcenja&daj=pr22052026",
-      "date": "Fri, 22 May 2026",
-      "source": "Državni hidrometeorološki zavod",
-      "sourceId": "dhmz",
-      "category": "domovina",
-      "tags": [],
-      "locations": [],
-      "importance": 40,
-      "originalTitle": "Dolazak prvih ovosezonskih vrućina",
-      "originalSummary": "Posebno priopćenje prognostičara DHMZ-a",
-      "editorialStatus": "rss",
-      "id": "ef6552c6a99e"
-    },
-    {
       "title": "Analiza ljeta 2026. po tipovima vremena",
       "summary": "Praćenje klime",
       "link": "//klima.hr/razno/publikacije/ljeto2026_tipovi.pdf",
@@ -458,24 +487,20 @@
       "id": "e51c421ed409"
     },
     {
-      "title": "Održan ICCED 2026",
-      "summary": "Dubrovnik okupio čelnike hidrometeoroloških službi srednje Europe",
-      "link": "//meteo.hr/objave_najave_natjecaji.php?section=onn¶m=objave&el=priopcenja&daj=pr29042026",
-      "date": "Wed, 29 Apr 2026",
+      "title": "Što su meteogrami i kako ih čitati",
+      "summary": "Sve što trebate znati o meteogramima",
+      "link": "//meteo.hr/objave_najave_natjecaji.php?section=onn¶m=objave&el=zanimljivosti&daj=zn13112026",
+      "date": "Fri, 13 Nov 2026",
       "source": "Državni hidrometeorološki zavod",
       "sourceId": "dhmz",
-      "category": "gradovi",
-      "tags": [
-        "gradovi"
-      ],
-      "locations": [
-        "Dubrovnik"
-      ],
-      "importance": 39,
-      "originalTitle": "Održan ICCED 2026",
-      "originalSummary": "Dubrovnik okupio čelnike hidrometeoroloških službi srednje Europe",
+      "category": "domovina",
+      "tags": [],
+      "locations": [],
+      "importance": 40,
+      "originalTitle": "Što su meteogrami i kako ih čitati",
+      "originalSummary": "Sve što trebate znati o meteogramima",
       "editorialStatus": "rss",
-      "id": "c843c0badab9"
+      "id": "6900d326d98b"
     },
     {
       "title": "Upozorenja za Hrvatsku po županijama",
@@ -496,24 +521,6 @@
       "id": "f09021567731"
     },
     {
-      "title": "EUMETNET obilježava 30 godina",
-      "summary": "Tri desetljeća europske meteorološke suradnje",
-      "link": "//meteo.hr/objave_najave_natjecaji.php?section=onn¶m=objave&el=zanimljivosti&daj=zn28052026",
-      "date": "Thu, 28 May 2026",
-      "source": "Državni hidrometeorološki zavod",
-      "sourceId": "dhmz",
-      "category": "svijet",
-      "tags": [
-        "svijet"
-      ],
-      "locations": [],
-      "importance": 39,
-      "originalTitle": "EUMETNET obilježava 30 godina",
-      "originalSummary": "Tri desetljeća europske meteorološke suradnje",
-      "editorialStatus": "rss",
-      "id": "63d079a857d6"
-    },
-    {
       "title": "Daljnje jačanje El Niña",
       "summary": "U velikom dijelu svijeta očekuju se iznadprosječne temperature i promijenjeni obrasci oborina",
       "link": "//meteo.hr/objave_najave_natjecaji.php?section=onn¶m=objave&el=priopcenja&daj=pr31072026",
@@ -530,24 +537,6 @@
       "originalSummary": "U velikom dijelu svijeta očekuju se iznadprosječne temperature i promijenjeni obrasci oborina",
       "editorialStatus": "rss",
       "id": "6aae27d8076a"
-    },
-    {
-      "title": "Zašto orkanski vjetar u Zagrebu nije isto što i bura u Rijeci?",
-      "summary": "Usporedba vjetroklima",
-      "link": "//meteo.hr/objave_najave_natjecaji.php?section=onn¶m=objave&el=zanimljivosti&daj=zn17042026",
-      "date": "Fri, 17 Apr 2026",
-      "source": "Državni hidrometeorološki zavod",
-      "sourceId": "dhmz",
-      "category": "gradovi",
-      "tags": [
-        "gradovi"
-      ],
-      "locations": [],
-      "importance": 36,
-      "originalTitle": "Zašto orkanski vjetar u Zagrebu nije isto što i bura u Rijeci?",
-      "originalSummary": "Usporedba vjetroklima",
-      "editorialStatus": "rss",
-      "id": "ad60c7372be9"
     }
   ]
 }
